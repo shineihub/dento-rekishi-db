@@ -1,46 +1,43 @@
-おとなでも間違う日本の伝統・歴史  更新手順
+おとなでも間違う日本の伝統・歴史  更新手順(日英対応・再構築版)
+
+■ 基本の考え方
+  データ(日本語と英語)は data/ に置き、build.py が docs/ を作る。docs/ は直接直さない。
+  英語は、項目ごとの en(name, plain_summary, established, claim_note, actors, caveats)と、
+  出典・用語集の英訳欄に持つ。英語が1つでも空だと build.py が止まり、どの項目かを表示する。
+  → 英語版が欠けたまま公開されることはない。
 
 ■ ファイルの構成
-  data/items.json      全項目(ここを直すのが基本)
-  data/sources.json    出典の一覧(ID → 種別・題名・URL)
-  data/glossary.json   用語集(語 → 読み・説明)
-  data/changelog.json  訂正・更新履歴(ページに表示される)
-  config/site.json     サイト名・公開URL(base_url)・リポジトリURL(repo_url)
-  template/            ページの雛形
-  build.py             上のデータからdocs/を作るスクリプト
-  docs/                公開されるファイル(build.pyが作る。直接は直さない)
+  data/items.json      全項目。ここに追加・修正する(ひな形: data/_item_template.json)
+  data/sources.json    出典 ID → type / title / url / type_en / title_en
+  data/glossary.json   用語集 用語 → reading / meaning / reading_en / meaning_en
+  data/labels.json     系統・年代・分野などの日本語→英語の対訳(新しい「主張のかたち」を作ったらここに足す)
+  data/changelog.json  全体の更新履歴(現在は画面に出していない。空でよい)
+  config/site.json     サイト名・公開URL・リポジトリURL
+  template/            ページの雛形(%%…%% の部分が自動で入る。見た目を変えるのはここ)
+  static/              og.png など、そのまま docs/ に置くファイル
+  tools/               移行・取り込み用の補助スクリプト
+  build.py             docs/ を作る
 
-■ 項目を足す・直す手順
-  1. data/items.json に項目を追加、または既存項目を直す。
-     必須: id, name, era, type, claim_form, fields, plain_summary, established,
-           claim_code(C/P/N), claim_note, actors, confidence, source_ids, caveats, last_checked
-  2. 新しい出典は data/sources.json に追加(IDは重ならないように。例 F01)。
-     URLは、実際に開いて確認できたものだけを書く。
-  3. data/changelog.json の先頭に、変更日と内容(と対象のID)を1行足す。
-  4. ターミナルで  python3 build.py  を実行。
-     → 検証に通らないと止まり、理由が表示される(IDの重複、未登録の出典、
-       「確認済」なのに出典が2件未満、など)。
-  5. docs/ の中身をコミットして公開(下記)。
+■ 項目を足す
+  1. 出典を data/sources.json に足す(ID は重ならない番号。url は、実際に開いて確認できたものだけ。なければ "")。
+  2. data/items.json に、ひな形をコピーして足す。source_ids に出典IDを並べる。
+     history は [日付, 日本語, 英語] の3つ組。
+  3. 用語に読みがなを付けたいときは data/glossary.json に足す(日英4欄とも必須)。
+  4. ターミナルで  python3 build.py
+     → 検証に通ると docs/ ができる。通らないと、理由が出て止まる。
+  5. docs/ の中身をGitHubの docs フォルダに置く(公開元は main / docs)。
+
+  まとめて取り込みたいとき: python3 tools/import_additions.py <追加候補.json>
 
 ■ 確度の付け方(サイトの定義と同じ)
-  確認済 : 複数の独立した出典で一致(辞典の集約は1系統として数える)
+  確認済 : 複数の独立した出典で一致(辞典の集約は1系統)。出典2件未満だと build.py が止まる
   要確認 : 出典が1系統、本文未読、または見解が分かれる
   確認不可: 検索では裏づけが得られなかった
-  変わりうる情報(法律・研究・情勢)は、last_checked を更新したときだけ日付を変える。
-
-■ 公開(GitHub Pages)
-  1. GitHubで新しいリポジトリを作り、このフォルダ一式をアップロードする。
-  2. リポジトリの Settings → Pages で、公開元を「main ブランチ / docs フォルダ」にする。
-  3. 公開URLが決まったら config/site.json の base_url に入れる
-     (例 https://アカウント名.github.io/リポジトリ名)。repo_url にもリポジトリのURLを入れる。
-  4. python3 build.py を再実行し、docs/ をコミットする。
-     (robots.txt・sitemap.xml・llms.txt のURLが __BASE_URL__ のままの間は、
-      検索エンジン向けの案内として機能しない)
-  5. リポジトリの Settings → Features で Issues を有効にすると、
-     誤りの指摘の受付窓口になる。
 
 ■ 注意
-  - GitHub Pagesは、公開サイト1GBまで、帯域は月100GBの目安(ソフト制限)。2026-10-25時点の公式の記載。
-    変わりうるので、公開前に公式ページで再確認する。
-  - llms.txt は提案段階のもので、正式な標準ではない。補助として置いている。
-  - 出典の文章は、長く引用せず、要点を自分の言葉で書く。
+  - og.png の画像には項目数が描かれている。増減したら作り直して static/ に置く(現在は108項目の版)。
+  - 年代の区分(古代〜年代不明)・系統(6種)・分野(5種)を増やすときは、template/ のタイル部分と
+    build.py の ERA_ORDER / TYPES / FIELDS も直す。
+  - 年代をまたぐ項目(例 R13)は、項目に "era_range" を書くと、その表記になる。
+  - 旧サイトの items.json 等から作り直したいとき: python3 tools/extract_from_live.py <旧フォルダ>
+    (data/ を上書きするので、追加後は使わない)

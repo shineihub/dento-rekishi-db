@@ -1,0 +1,61 @@
+{
+ "era": {
+  "古代": "Ancient",
+  "中世": "Medieval",
+  "近世": "Early modern",
+  "明治": "Meiji",
+  "大正": "Taishō",
+  "昭和初期": "Early Shōwa",
+  "昭和戦中": "Wartime Shōwa",
+  "昭和戦後": "Postwar Shōwa",
+  "平成以降": "Heisei and after",
+  "年代不明": "Date unknown"
+ },
+ "type": {
+  "外来・移民の歴史": "Foreign and immigrant history",
+  "宗教史の流れ": "Currents in religious history",
+  "地域でちがう": "Differs by region",
+  "近代の創作": "Invented in modern times",
+  "制度の経緯": "History of institutions",
+  "戦争の記録": "Records of war"
+ },
+ "field": {
+  "歴史": "History",
+  "文化": "Culture",
+  "宗教": "Religion",
+  "習慣": "Customs",
+  "マナー": "Manners"
+ },
+ "claim_form": {
+  "最近の異物型への反証": "Rebuttal of the “recent foreign body” type",
+  "固有・純粋型への反証": "Rebuttal of the “unique and pure” type",
+  "固有・純粋型": "“Unique and pure” type",
+  "忘れられた流れ": "Forgotten currents",
+  "古来・伝統型": "“Ancient tradition” type",
+  "全国画一型への反証": "Rebuttal of the “same nationwide” type",
+  "数値・位置づけの誤解型": "Misunderstanding of numbers or position",
+  "否定・縮小型": "Denial or minimization type",
+  "最近の異物型": "“Recent foreign body” type"
+ },
+ "confidence": {
+  "要確認": "Needs checking",
+  "確認済": "Confirmed"
+ },
+ "claim_status": {
+  "未確認": "Not confirmed",
+  "間接・部分的": "Indirect or partial",
+  "出典で確認": "Confirmed in sources"
+ },
+ "era_range": {
+  "平成以降": "1989–",
+  "昭和初期": "1926–1937",
+  "大正": "1912–1926",
+  "近世": "1573–1868",
+  "明治": "1868–1912",
+  "古代": "〜1185",
+  "昭和戦中": "1937–1945",
+  "中世": "1185–1573",
+  "昭和戦後": "1945–1989",
+  "年代不明": "時期を確認できず"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "id": "K30",
+ "name": "項目名(日本語)",
+ "type": "戦争の記録",
+ "claim_form": "否定・縮小型",
+ "era": "昭和戦中",
+ "fields": ["歴史"],
+ "plain_summary": "一覧に出る1〜2文の要約(です・ます調)。",
+ "established": "くわしい解説。改行は \\n で書く。",
+ "claim_status": "未確認",
+ "claim_note": "よく聞く言い方。(この言い方が実際にどこで使われているかは、まだ調べていません。)",
+ "actors": "かかわった人・組織",
+ "confidence": "要確認",
+ "caveats": "気をつけたい点・別の見方",
+ "last_checked": "2026-12-10",
+ "era_range": "(年代をまたぐ項目だけ。通常は書かない)",
+ "source_ids": ["F253"],
+ "history": [["2026-12-10", "新しく追加しました。", "Newly added."]],
+ "en": {
+  "name": "English name",
+  "plain_summary": "English summary.",
+  "established": "English explanation.",
+  "claim_note": "English version of the commonly heard claim.",
+  "actors": "English: people and organizations involved",
+  "caveats": "English: points to note and other views"
+ }
+}
