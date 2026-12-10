@@ -1,6 +1,6 @@
 # おとなでも間違う日本の伝統・歴史
 
-公開日: 2026-11-22 / 項目数: 95 (確認済 13・要確認 82・確認不可 0)
+公開日: 2026-12-10 / 項目数: 108 (確認済 13・要確認 95・確認不可 0)
 
 引用時は項目ID・確度・各項目の最終確認日を添えてください。確度の定義: 確認済=独立した複数の出典が一致、要確認=単一系統・本文未読・見解が分かれる、確認不可=裏付け未発見。
 
@@ -63,6 +63,7 @@
 - S01 「我が国固有の武道」の位置づけ [昭和初期・要確認] 最終確認日 2026-10-24
 - G03 戦前のイスラム教徒とモスク・回教政策 [昭和初期・要確認] 最終確認日 2026-10-24
 - L02 ひな人形の男雛・女雛の左右 [昭和初期・要確認] 最終確認日 2026-11-20
+- K17 平頂山事件(1932年9月16日) [昭和初期・要確認] 最終確認日 2026-12-10
 - W01 『国体の本義』(1937) [昭和戦中・要確認] 最終確認日 2026-11-20
 - W02 紀元二千六百年(1940)の奉祝 [昭和戦中・確認済] 最終確認日 2026-11-20
 - W03 家庭祭祀・神宮大麻の頒布(神棚) [昭和戦中・要確認] 最終確認日 2026-10-24
@@ -81,6 +82,18 @@
 - K14 重慶爆撃(1938〜1943年) [昭和戦中・要確認] 最終確認日 2026-11-21
 - K15 特攻(特別攻撃)と「志願」 [昭和戦中・要確認] 最終確認日 2026-11-21
 - K16 日本軍の毒ガス(化学兵器)使用(日中戦争) [昭和戦中・要確認] 最終確認日 2026-11-21
+- K18 シンガポールの華僑粛清(1942年)とイギリス軍法廷 [昭和戦中・要確認] 最終確認日 2026-12-10
+- K19 マレー半島の華僑粛清(1942年)とマラッカ「9・5事件」(1945年) [昭和戦中・要確認] 最終確認日 2026-12-10
+- K20 ポンティアナ事件(西ボルネオ、1943〜44年)と海軍中将の処刑 [昭和戦中・要確認] 最終確認日 2026-12-10
+- K21 カラゴン村事件(ビルマ、1945年7月)と英国軍法廷 [昭和戦中・要確認] 最終確認日 2026-12-10
+- K22 アンダマン諸島でのインド人殺害(1944年) [昭和戦中・要確認] 最終確認日 2026-12-10
+- K23 ナウル島民の強制移送(1943年) [昭和戦中・要確認] 最終確認日 2026-12-10
+- K24 ロームシャ(労務者)と泰緬鉄道のアジア人労働者 [昭和戦中・要確認] 最終確認日 2026-12-10
+- K25 ベトナム大飢饉(1944〜45年)と占領政策 [昭和戦中・要確認] 最終確認日 2026-12-10
+- K26 朝鮮人・台湾人のBC級戦犯 [昭和戦中・要確認] 最終確認日 2026-12-10
+- K27 BC級戦犯裁判の全体像と限界 [昭和戦中・要確認] 最終確認日 2026-12-10
+- K28 マニラ・ベイビューホテル事件(1945年2月) [昭和戦中・要確認] 最終確認日 2026-12-10
+- K29 「アジア解放」を掲げた政策文書と、占領地の位置づけ(大東亜政略指導大綱ほか) [昭和戦中・要確認] 最終確認日 2026-12-10
 - P01 成人式 [昭和戦後・要確認] 最終確認日 2026-11-20
 - P02 「伝統的家族」像と日本型福祉社会 [昭和戦後・要確認] 最終確認日 2026-10-24
 - P03 江戸しぐさ [昭和戦後・要確認] 最終確認日 2026-10-24
@@ -104,7 +117,7 @@
 
 ## English
 
-Traditions and History of Japan That Even Adults Get Wrong: a reference database of 95 items about common misconceptions on Japanese tradition and history, each with sources, a confidence mark (Confirmed / Needs checking / Not confirmable), caveats and a last-checked date. English text is a machine translation (by Claude) of the Japanese original and is in the en object of each item in data.json. Add ?lang=en to the page URL for the English view.
+Traditions and History of Japan That Even Adults Get Wrong: a reference database of 108 items about common misconceptions on Japanese tradition and history, each with sources, a confidence mark (Confirmed / Needs checking / Not confirmable), caveats and a last-checked date. English text is a machine translation (by Claude) of the Japanese original and is in the en object of each item in data.json. Add ?lang=en to the page URL for the English view.
 
 - G01 Toraijin and ancient immigrants [Ancient, Needs checking] last checked 2026-11-20
 - G02 The making of the Japanese people (genome research) [Ancient, Needs checking] last checked 2026-10-24
@@ -163,6 +176,7 @@ Traditions and History of Japan That Even Adults Get Wrong: a reference database
 - S01 The positioning of “Japan’s own martial arts” [Early Shōwa, Needs checking] last checked 2026-10-24
 - G03 Prewar Muslims, mosques and the “Islam policy” (kaikyō seisaku) [Early Shōwa, Needs checking] last checked 2026-10-24
 - L02 Left and right placement of the male and female hina dolls [Early Shōwa, Needs checking] last checked 2026-11-20
+- K17 Pingdingshan massacre (16 September 1932) [Early Shōwa, Needs checking] last checked 2026-12-10
 - W01 “Kokutai no Hongi” (1937) [Wartime Shōwa, Needs checking] last checked 2026-11-20
 - W02 The 2600th anniversary celebrations of 1940 (Kigen 2600) [Wartime Shōwa, Confirmed] last checked 2026-11-20
 - W03 Household rites and the distribution of Jingū taima (kamidana) [Wartime Shōwa, Needs checking] last checked 2026-10-24
@@ -181,6 +195,18 @@ Traditions and History of Japan That Even Adults Get Wrong: a reference database
 - K14 The bombing of Chongqing (1938–1943) [Wartime Shōwa, Needs checking] last checked 2026-11-21
 - K15 Tokkō (special attacks) and “volunteering” [Wartime Shōwa, Needs checking] last checked 2026-11-21
 - K16 Use of poison gas (chemical weapons) by the Japanese military (Sino-Japanese War) [Wartime Shōwa, Needs checking] last checked 2026-11-21
+- K18 Sook Ching in Singapore (1942) and the British trial [Wartime Shōwa, Needs checking] last checked 2026-12-10
+- K19 Purge of ethnic Chinese on the Malay Peninsula (1942) and the Malacca incident of 5 Sept 1945 [Wartime Shōwa, Needs checking] last checked 2026-12-10
+- K20 Pontianak incidents (West Borneo, 1943–44) and the execution of a vice admiral [Wartime Shōwa, Needs checking] last checked 2026-12-10
+- K21 Kalagon massacre (Burma, July 1945) and the British trial [Wartime Shōwa, Needs checking] last checked 2026-12-10
+- K22 Killings of Indians in the Andaman Islands (1944) [Wartime Shōwa, Needs checking] last checked 2026-12-10
+- K23 Forced deportation of Nauruans (1943) [Wartime Shōwa, Needs checking] last checked 2026-12-10
+- K24 Romusha and Asian laborers on the Burma–Thailand Railway [Wartime Shōwa, Needs checking] last checked 2026-12-10
+- K25 Vietnamese famine of 1944–45 and occupation policy [Wartime Shōwa, Needs checking] last checked 2026-12-10
+- K26 Korean and Taiwanese BC-class war criminals [Wartime Shōwa, Needs checking] last checked 2026-12-10
+- K27 Overview and limits of the BC-class war crimes trials [Wartime Shōwa, Needs checking] last checked 2026-12-10
+- K28 Bay View Hotel incident, Manila (February 1945) [Wartime Shōwa, Needs checking] last checked 2026-12-10
+- K29 Policy documents and the status of occupied territories (Greater East Asia Political Strategy outline etc.) [Wartime Shōwa, Needs checking] last checked 2026-12-10
 - P01 Coming-of-age ceremony (seijin-shiki) [Postwar Shōwa, Needs checking] last checked 2026-11-20
 - P02 The “traditional family” image and the Japanese-style welfare society [Postwar Shōwa, Needs checking] last checked 2026-10-24
 - P03 Edo-shigusa [Postwar Shōwa, Needs checking] last checked 2026-10-24
