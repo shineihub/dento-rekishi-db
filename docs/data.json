@@ -1,5 +1,5 @@
 {
- "retrieved": "2026-12-10",
+ "retrieved": "2026-12-13",
  "glossary": {
   "上知令": {
    "reading": "あげちれい",
@@ -1128,6 +1128,30 @@
    "meaning": "鎌倉後期に、持明院統と大覚寺統の二つの皇統が、交互に天皇になった慣行。",
    "reading_en": "Ryōtō tetsuritsu",
    "meaning_en": "The practice in the late Kamakura period in which the two imperial lines, Jimyōin-tō and Daikakuji-tō, alternately took the throne."
+  },
+  "訴因": {
+   "reading": "そいん",
+   "meaning": "起訴状で、罪に問う理由を一つずつ分けて示したもの。",
+   "reading_en": "Soin (count)",
+   "meaning_en": "Each separate charge set out in an indictment."
+  },
+  "松井石根": {
+   "reading": "まついいわね",
+   "meaning": "南京攻略のときの日本軍の司令官。",
+   "reading_en": "Matsui Iwane",
+   "meaning_en": "Commander of the Japanese forces at the capture of Nanjing."
+  },
+  "重光葵": {
+   "reading": "しげみつまもる",
+   "meaning": "外務大臣を務めた外交官。",
+   "reading_en": "Shigemitsu Mamoru",
+   "meaning_en": "A diplomat who served as foreign minister."
+  },
+  "広田弘毅": {
+   "reading": "ひろたこうき",
+   "meaning": "首相や外務大臣を務めた外交官。",
+   "reading_en": "Hirota Kōki",
+   "meaning_en": "A diplomat who served as prime minister and foreign minister."
   }
  },
  "items": [
@@ -8867,6 +8891,828 @@
      "url": "https://www.morozoff.co.jp/company_ir/news_release/pdf/release_190110_02.pdf",
      "title_en": "Morozoff news release (January 2019)",
      "type_en": "Corporate announcement (Morozoff; the party’s own material)"
+    }
+   ]
+  },
+  {
+   "id": "K30",
+   "name": "東京裁判の「A級」は罪の重さの順位ではない",
+   "type": "戦争の記録",
+   "claim_form": "数値・位置づけの誤解型",
+   "era": "昭和戦後",
+   "era_range": "1945–1989",
+   "fields": [
+    "歴史"
+   ],
+   "plain_summary": "「A級」は、裁判所が扱う犯罪の種類の名前です。B級やC級より重い、という順位を表すものではありません。",
+   "established": "極東国際軍事裁判所条例の第5条は、犯罪を3種類に分けています。a は平和に対する罪、b は通例の戦争犯罪、c は人道に対する罪です。\n「A級戦犯」は a の種類に関わる呼び方です。疑いをかけられた人、起訴された人、有罪になった人は、区別して考える必要があります。",
+   "antiquity_claim_status": "未確認",
+   "claim_note": "「A級戦犯はいちばん悪いランクの戦犯」と言われることがあります。(この言い方が実際にどこで使われているかは、まだ調べていません。)",
+   "actors": "連合国(条例の制定)、極東国際軍事裁判所",
+   "confidence": "確認済",
+   "caveats": "呼び方は日常語として別の意味(重大な失敗をした人など)でも使われます。",
+   "last_checked": "2026-12-13",
+   "history": [
+    [
+     "2026-12-13",
+     "新しく追加しました。"
+    ]
+   ],
+   "en": {
+    "name": "“Class A” at the Tokyo trial is not a ranking of seriousness",
+    "plain_summary": "“Class A” names a category of crime. It does not rank it above Classes B and C.",
+    "established": "Article 5 of the Charter divides crimes into three kinds: (a) crimes against peace, (b) conventional war crimes, (c) crimes against humanity.\nSuspects, indicted defendants and convicted persons should be distinguished.",
+    "claim_note": "Some say a “Class A war criminal” is the worst rank of war criminal. (Where this is actually said has not been checked.)",
+    "actors": "The Allied powers (who set the Charter), the tribunal",
+    "caveats": "In everyday Japanese the term is also used figuratively.",
+    "era": "Postwar Shōwa",
+    "type": "Records of war",
+    "fields": [
+     "History"
+    ],
+    "claim_form": "Misunderstanding of numbers or position",
+    "confidence": "Confirmed",
+    "antiquity_claim_status": "Not confirmed",
+    "history": [
+     "Newly added."
+    ]
+   },
+   "sources": [
+    {
+     "id": "F280",
+     "type": "条例本文(抜粋のみ)",
+     "title": "極東国際軍事裁判所条例(マールブルク大学掲載)",
+     "url": "https://www.uni-marburg.de/de/icwc/zentrum/pdfs/imtfec.pdf",
+     "title_en": "Charter of the IMTFE (hosted by the University of Marburg)",
+     "type_en": "Charter text (excerpt only)"
+    },
+    {
+     "id": "F281",
+     "type": "解説(筆者情報未確認)",
+     "title": "Diplomacy and Law「Tokyo Trials」解説",
+     "url": "https://www.diplomacyandlaw.com/post/tokyo-trials",
+     "title_en": "Diplomacy and Law, commentary on the Tokyo Trials",
+     "type_en": "Commentary (author not confirmed)"
+    }
+   ]
+  },
+  {
+   "id": "K31",
+   "name": "パール判事は南京の残虐行為を否定していない",
+   "type": "戦争の記録",
+   "claim_form": "否定・縮小型",
+   "era": "昭和戦後",
+   "era_range": "1945–1989",
+   "fields": [
+    "歴史"
+   ],
+   "plain_summary": "パール判事は被告全員の無罪を主張しましたが、南京で日本兵の行為が残虐だったことには疑いがないと書きました。",
+   "established": "インドのパール判事は、反対意見で被告の刑事責任を否定しました。\nその一方、南京については、証拠への異議をすべて考慮しても、日本兵の行為が残虐だったことに疑いはないという趣旨を述べています。「行為があったこと」と「被告に責任があること」は別の問いです。",
+   "antiquity_claim_status": "未確認",
+   "claim_note": "「パール判事は南京事件はなかったと判断した」と言われることがあります。(この言い方が実際にどこで使われているかは、まだ調べていません。)",
+   "actors": "パール判事、松井石根ほか被告",
+   "confidence": "確認済",
+   "caveats": "パール判事は検察側の主要な証人の証言に強い疑いも示しました。犠牲者数を認定したわけではありません。意見書の全文はまだ通読していません。",
+   "last_checked": "2026-12-13",
+   "history": [
+    [
+     "2026-12-13",
+     "新しく追加しました。"
+    ]
+   ],
+   "en": {
+    "name": "Justice Pal did not deny the atrocities at Nanjing",
+    "plain_summary": "Pal argued that all defendants should be acquitted, but wrote that there was no doubt the conduct of Japanese soldiers at Nanjing was atrocious.",
+    "established": "Justice Pal of India rejected the defendants’ criminal liability in his dissent.\nOn Nanjing, however, he wrote in effect that even allowing for every objection to the evidence, the soldiers’ conduct was atrocious. Whether acts occurred and whether the accused were responsible are separate questions.",
+    "claim_note": "Some say Pal found that the Nanjing Incident did not happen. (Where this is actually said has not been checked.)",
+    "actors": "Justice Pal; Matsui Iwane and other defendants",
+    "caveats": "Pal also strongly doubted key prosecution witnesses and did not determine a number of victims. The full text of the dissent has not yet been read.",
+    "era": "Postwar Shōwa",
+    "type": "Records of war",
+    "fields": [
+     "History"
+    ],
+    "claim_form": "Denial or minimization type",
+    "confidence": "Confirmed",
+    "antiquity_claim_status": "Not confirmed",
+    "history": [
+     "Newly added."
+    ]
+   },
+   "sources": [
+    {
+     "id": "F283",
+     "type": "学術誌(Asia-Pacific Journal: Japan Focus)",
+     "title": "中島岳志「東京裁判、パール判事、および修正主義的歴史歪曲」2011",
+     "url": "https://apjjf.org/2011/9/44/nakajima-takeshi/3627/article",
+     "title_en": "Nakajima Takeshi, “The Tokyo Tribunal, Justice Pal and the Revisionist Distortion of History”, 2011",
+     "type_en": "Academic journal (Asia-Pacific Journal: Japan Focus)"
+    },
+    {
+     "id": "F284",
+     "type": "教材解説",
+     "title": "Facing History and Ourselves「Responsibility of Command」",
+     "url": "https://www.facinghistory.org/resource-library/responsibility-command",
+     "title_en": "Facing History and Ourselves, “Responsibility of Command”",
+     "type_en": "Educational commentary"
+    },
+    {
+     "id": "F285",
+     "type": "学生論文",
+     "title": "L. Barclay, パール反対意見に関する論文(ストラスクライド大学 学生法学レビュー 2018)",
+     "url": "https://www.strath.ac.uk/media/1newwebsite/departmentsubject/law/documents/studentlawreview/fourthedition/Barclay_(1).pdf",
+     "title_en": "L. Barclay, paper on Pal’s dissent (University of Strathclyde student law review, 2018)",
+     "type_en": "Student paper"
+    }
+   ]
+  },
+  {
+   "id": "K32",
+   "name": "パール判事の反対意見と「日本無罪論」",
+   "type": "戦争の記録",
+   "claim_form": "数値・位置づけの誤解型",
+   "era": "昭和戦後",
+   "era_range": "1945–1989",
+   "fields": [
+    "歴史"
+   ],
+   "plain_summary": "パール判事が述べたのは、被告に国際法上の刑事責任はないという意見です。「日本の行動は正しかった」と認めたという読み方には、強い異論があります。",
+   "established": "中島岳志氏は「日本無罪」という読みを誤読と評価し、パール判事が指導者たちはおそらく誤っていたと書いた点を挙げています。\n同氏の論文によると、『日本無罪論』という題は田中正明氏の1952年の本に由来し、引用は公正でも題名が主張をゆがめています。",
+   "antiquity_claim_status": "未確認",
+   "claim_note": "「パール判事は日本は無罪、つまり日本は正しかったと判断した」と言われることがあります。(この言い方が実際にどこで使われているかは、まだ調べていません。)",
+   "actors": "パール判事、田中正明、中島岳志",
+   "confidence": "要確認",
+   "caveats": "反対意見を日本の戦争の正当性を支えるものと読む論者もいます。評価は分かれます。",
+   "last_checked": "2026-12-13",
+   "history": [
+    [
+     "2026-12-13",
+     "新しく追加しました。"
+    ]
+   ],
+   "en": {
+    "name": "Pal’s dissent and the “Japan is innocent” thesis",
+    "plain_summary": "Pal held that the accused bore no criminal liability under international law. The reading that he endorsed Japan’s conduct is strongly disputed.",
+    "established": "Nakajima Takeshi calls the “Japan is innocent” reading a misreading and notes that Pal wrote the leaders were perhaps wrong.\nAccording to him the phrase comes from the title of Tanaka Masaaki’s 1952 book, which distorts Pal’s argument.",
+    "claim_note": "Some say Pal ruled that Japan was innocent, that is, in the right. (Where this is actually said has not been checked.)",
+    "actors": "Justice Pal, Tanaka Masaaki, Nakajima Takeshi",
+    "caveats": "Others read the dissent as supporting the legitimacy of Japan’s war. Assessments differ.",
+    "era": "Postwar Shōwa",
+    "type": "Records of war",
+    "fields": [
+     "History"
+    ],
+    "claim_form": "Misunderstanding of numbers or position",
+    "confidence": "Needs checking",
+    "antiquity_claim_status": "Not confirmed",
+    "history": [
+     "Newly added."
+    ]
+   },
+   "sources": [
+    {
+     "id": "F283",
+     "type": "学術誌(Asia-Pacific Journal: Japan Focus)",
+     "title": "中島岳志「東京裁判、パール判事、および修正主義的歴史歪曲」2011",
+     "url": "https://apjjf.org/2011/9/44/nakajima-takeshi/3627/article",
+     "title_en": "Nakajima Takeshi, “The Tokyo Tribunal, Justice Pal and the Revisionist Distortion of History”, 2011",
+     "type_en": "Academic journal (Asia-Pacific Journal: Japan Focus)"
+    },
+    {
+     "id": "F285",
+     "type": "学生論文",
+     "title": "L. Barclay, パール反対意見に関する論文(ストラスクライド大学 学生法学レビュー 2018)",
+     "url": "https://www.strath.ac.uk/media/1newwebsite/departmentsubject/law/documents/studentlawreview/fourthedition/Barclay_(1).pdf",
+     "title_en": "L. Barclay, paper on Pal’s dissent (University of Strathclyde student law review, 2018)",
+     "type_en": "Student paper"
+    }
+   ]
+  },
+  {
+   "id": "K33",
+   "name": "東京裁判は真珠湾攻撃をどう裁いたか",
+   "type": "戦争の記録",
+   "claim_form": "数値・位置づけの誤解型",
+   "era": "昭和戦後",
+   "era_range": "1945–1989",
+   "fields": [
+    "歴史"
+   ],
+   "plain_summary": "判決は、この攻撃を侵略戦争だったと認定しました。通告の問題を理由に有罪にしたのではありません。「問題のない攻撃」とされたわけでもありません。",
+   "established": "日本は攻撃の直前に交渉打ち切りの覚書を渡す計画で、戦術的奇襲を狙っていました。実際の手交は攻撃より後になりました。\n判決は、開戦条約(ハーグ第3条約)が事前の明確な通告を義務づけると認めましたが、違反があったかは明確に判断していません。真珠湾の「殺人」の訴因も、侵略戦争を有罪にするので判断不要としました。",
+   "antiquity_claim_status": "未確認",
+   "claim_note": "「東京裁判で真珠湾攻撃は問題ないとされた」または「通告なしのだまし討ちとして有罪になった」と言われることがあります。(この言い方が実際にどこで使われているかは、まだ調べていません。)",
+   "actors": "日本政府・軍、米国政府、極東国際軍事裁判所",
+   "confidence": "確認済",
+   "caveats": "覚書が開戦条約の求める通告にあたるかは別の論点です。判決の日本語訳との照合はまだしていません。",
+   "last_checked": "2026-12-13",
+   "history": [
+    [
+     "2026-12-13",
+     "新しく追加しました。"
+    ]
+   ],
+   "en": {
+    "name": "How the Tokyo judgment treated Pearl Harbor",
+    "plain_summary": "The judgment held the attack to be part of a war of aggression. The conviction did not rest on the notice issue, nor was the attack declared unobjectionable.",
+    "established": "Japan planned to hand over a note breaking off negotiations just before the attack, aiming at tactical surprise; delivery actually came after the attack.\nThe judgment held that Hague Convention III requires prior explicit warning but gave no clear ruling on breach. The Pearl Harbor murder count was left undetermined.",
+    "claim_note": "Some say the tribunal found nothing wrong with Pearl Harbor, or that it convicted it as a sneak attack without notice. (Where this is actually said has not been checked.)",
+    "actors": "The Japanese government and military, the U.S. government, the tribunal",
+    "caveats": "Whether the note counted as the warning required by the Convention is a separate question.",
+    "era": "Postwar Shōwa",
+    "type": "Records of war",
+    "fields": [
+     "History"
+    ],
+    "claim_form": "Misunderstanding of numbers or position",
+    "confidence": "Confirmed",
+    "antiquity_claim_status": "Not confirmed",
+    "history": [
+     "Newly added."
+    ]
+   },
+   "sources": [
+    {
+     "id": "F279",
+     "type": "判決(極東国際軍事裁判。本文転載)",
+     "title": "東京裁判判決の真珠湾に関する部分(Famous Trials)",
+     "url": "https://www.famous-trials.com/tokyo-war-crimes-trial/2727-judgment-regarding-pearl-harbor-in-the-tokyo-war-crimes-trial",
+     "title_en": "Tokyo judgment, passage regarding Pearl Harbor (Famous Trials)",
+     "type_en": "Judgment (International Military Tribunal for the Far East; text reprinted)"
+    },
+    {
+     "id": "F286",
+     "type": "書籍所収論文(抜粋のみ)",
+     "title": "戸谷由麻の論文『Beyond Victor’s Justice? The Tokyo War Crimes Trial Revisited』所収",
+     "url": "https://www.icc-cpi.int/sites/default/files/NR/rdonlyres/A9B8696D-FF7E-4CF0-90B0-F47C4C2D9EAB/283891/Totanichapter_correctversion.pdf",
+     "title_en": "Totani Yuma, chapter in “Beyond Victor’s Justice? The Tokyo War Crimes Trial Revisited”",
+     "type_en": "Paper in a book (excerpt only)"
+    }
+   ]
+  },
+  {
+   "id": "K34",
+   "name": "死刑の7人は「A級の罪」だけで死刑になったのではない",
+   "type": "戦争の記録",
+   "claim_form": "数値・位置づけの誤解型",
+   "era": "昭和戦後",
+   "era_range": "1945–1989",
+   "fields": [
+    "歴史"
+   ],
+   "plain_summary": "死刑判決を受けた7人は、全員が捕虜や民間人への犯罪に関わる訴因でも有罪でした。",
+   "established": "7人は、訴因54(違反行為の命令・許可)か55(防止を怠った責任)のどちらか、または両方で有罪です。\n54で有罪:東条英機、土肥原賢二、板垣征四郎、木村兵太郎、武藤章。\n55で有罪:木村兵太郎、武藤章、広田弘毅、松井石根。",
+   "antiquity_claim_status": "未確認",
+   "claim_note": "「A級戦犯として平和に対する罪で死刑になった」と言われることがあります。(この言い方が実際にどこで使われているかは、まだ調べていません。)",
+   "actors": "死刑判決の7人、極東国際軍事裁判所",
+   "confidence": "確認済",
+   "caveats": "刑は有罪の訴因全体に対して言い渡され、どの訴因が死刑を決めたかは判決に書かれていません。54か55で有罪でも死刑でなかった被告もいます。",
+   "last_checked": "2026-12-13",
+   "history": [
+    [
+     "2026-12-13",
+     "新しく追加しました。"
+    ]
+   ],
+   "en": {
+    "name": "The seven sentenced to death were not convicted of “Class A” crimes alone",
+    "plain_summary": "All seven were also convicted on counts concerning crimes against prisoners or civilians.",
+    "established": "Each was convicted on Count 54 (ordering or permitting violations), Count 55 (failure to prevent) or both.\nCount 54: Tojo, Doihara, Itagaki, Kimura, Muto. Count 55: Kimura, Muto, Hirota, Matsui.",
+    "claim_note": "Some say they were executed for crimes against peace as Class A criminals. (Where this is actually said has not been checked.)",
+    "actors": "The seven defendants, the tribunal",
+    "caveats": "Sentences covered all counts together; the judgment does not say which count decided death. Some convicted on 54 or 55 were not sentenced to death.",
+    "era": "Postwar Shōwa",
+    "type": "Records of war",
+    "fields": [
+     "History"
+    ],
+    "claim_form": "Misunderstanding of numbers or position",
+    "confidence": "Confirmed",
+    "antiquity_claim_status": "Not confirmed",
+    "history": [
+     "Newly added."
+    ]
+   },
+   "sources": [
+    {
+     "id": "F277",
+     "type": "判決(極東国際軍事裁判。本文転載)",
+     "title": "極東国際軍事裁判所判決 第10章 判定(HyperWar)",
+     "url": "https://www.ibiblio.org/hyperwar/PTO/IMTFE/IMTFE-10.html",
+     "title_en": "IMTFE Judgment, Chapter X, Verdicts (HyperWar)",
+     "type_en": "Judgment (International Military Tribunal for the Far East; text reprinted)"
+    },
+    {
+     "id": "F287",
+     "type": "個人・団体サイトの解説",
+     "title": "History Room「IMTFE Sentences」",
+     "url": "https://history-room.co.uk/?p=447",
+     "title_en": "History Room, “IMTFE Sentences”",
+     "type_en": "Commentary (individual or group site)"
+    }
+   ]
+  },
+  {
+   "id": "K35",
+   "name": "松井石根は「虐殺を命令した罪」では無罪",
+   "type": "戦争の記録",
+   "claim_form": "数値・位置づけの誤解型",
+   "era": "昭和戦後",
+   "era_range": "1945–1989",
+   "fields": [
+    "歴史"
+   ],
+   "plain_summary": "松井石根は命令の訴因では無罪で、残虐行為を防ぐ義務を怠った責任で死刑になりました。",
+   "established": "松井は訴因54(命令・許可)が無罪、訴因55(防止を怠った)が有罪でした。判決は、何が起きているかを知りながら有効な手を打たなかったと認定しています。平和に対する罪の訴因も無罪です。",
+   "antiquity_claim_status": "未確認",
+   "claim_note": "「松井石根は南京での虐殺を命令して死刑になった」と言われることがあります。(この言い方が実際にどこで使われているかは、まだ調べていません。)",
+   "actors": "松井石根、極東国際軍事裁判所",
+   "confidence": "確認済",
+   "caveats": "命令の訴因が無罪であることは、残虐行為がなかったという意味ではありません。",
+   "last_checked": "2026-12-13",
+   "history": [
+    [
+     "2026-12-13",
+     "新しく追加しました。"
+    ]
+   ],
+   "en": {
+    "name": "Matsui Iwane was acquitted of ordering atrocities",
+    "plain_summary": "He was acquitted on the ordering count and sentenced to death for failing in his duty to prevent atrocities.",
+    "established": "He was acquitted on Count 54 and convicted on Count 55. The judgment found he knew what was happening and took no effective steps. He was also acquitted of crimes against peace.",
+    "claim_note": "Some say Matsui was executed for ordering the massacre at Nanjing. (Where this is actually said has not been checked.)",
+    "actors": "Matsui Iwane, the tribunal",
+    "caveats": "Acquittal on the ordering count does not mean the atrocities did not occur.",
+    "era": "Postwar Shōwa",
+    "type": "Records of war",
+    "fields": [
+     "History"
+    ],
+    "claim_form": "Misunderstanding of numbers or position",
+    "confidence": "Confirmed",
+    "antiquity_claim_status": "Not confirmed",
+    "history": [
+     "Newly added."
+    ]
+   },
+   "sources": [
+    {
+     "id": "F277",
+     "type": "判決(極東国際軍事裁判。本文転載)",
+     "title": "極東国際軍事裁判所判決 第10章 判定(HyperWar)",
+     "url": "https://www.ibiblio.org/hyperwar/PTO/IMTFE/IMTFE-10.html",
+     "title_en": "IMTFE Judgment, Chapter X, Verdicts (HyperWar)",
+     "type_en": "Judgment (International Military Tribunal for the Far East; text reprinted)"
+    },
+    {
+     "id": "F281",
+     "type": "解説(筆者情報未確認)",
+     "title": "Diplomacy and Law「Tokyo Trials」解説",
+     "url": "https://www.diplomacyandlaw.com/post/tokyo-trials",
+     "title_en": "Diplomacy and Law, commentary on the Tokyo Trials",
+     "type_en": "Commentary (author not confirmed)"
+    }
+   ]
+  },
+  {
+   "id": "K36",
+   "name": "被告は28人、判決を受けたのは25人",
+   "type": "戦争の記録",
+   "claim_form": "数値・位置づけの誤解型",
+   "era": "昭和戦後",
+   "era_range": "1945–1989",
+   "fields": [
+    "歴史"
+   ],
+   "plain_summary": "起訴されたのは28人ですが、判決を受けたのは25人です。",
+   "established": "松岡洋右と永野修身は裁判の途中で死亡し、大川周明は訴訟能力がないとされました。\n25人の刑は、死刑7人、終身刑16人、禁錮20年が1人(東郷茂徳)、禁錮7年が1人(重光葵)です。",
+   "antiquity_claim_status": "未確認",
+   "claim_note": "「A級戦犯28人全員が有罪判決を受けた」と言われることがあります。(この言い方が実際にどこで使われているかは、まだ調べていません。)",
+   "actors": "被告、極東国際軍事裁判所",
+   "confidence": "確認済",
+   "caveats": "「A級戦犯容疑者」として拘束された人の範囲は、起訴された28人より広いので区別が必要です。",
+   "last_checked": "2026-12-13",
+   "history": [
+    [
+     "2026-12-13",
+     "新しく追加しました。"
+    ]
+   ],
+   "en": {
+    "name": "28 defendants were indicted; 25 received judgment",
+    "plain_summary": "Twenty-eight were indicted but only 25 received a verdict.",
+    "established": "Matsuoka and Nagano died during the trial and Okawa was found unfit to stand trial.\nSentences: 7 death, 16 life, 20 years for Togo, 7 years for Shigemitsu.",
+    "claim_note": "Some say all 28 Class A defendants were convicted. (Where this is actually said has not been checked.)",
+    "actors": "The defendants, the tribunal",
+    "caveats": "The circle of people held as Class A suspects was wider than the 28 indicted.",
+    "era": "Postwar Shōwa",
+    "type": "Records of war",
+    "fields": [
+     "History"
+    ],
+    "claim_form": "Misunderstanding of numbers or position",
+    "confidence": "Confirmed",
+    "antiquity_claim_status": "Not confirmed",
+    "history": [
+     "Newly added."
+    ]
+   },
+   "sources": [
+    {
+     "id": "F282",
+     "type": "官公庁(米国)",
+     "title": "米国務省 FRUS 1948年第6巻 文書613(判決の報告)",
+     "url": "https://history.state.gov/historicaldocuments/frus1948v06/d613",
+     "title_en": "U.S. Department of State, FRUS 1948, vol. VI, document 613 (report on the judgment)",
+     "type_en": "Government office (United States)"
+    },
+    {
+     "id": "F277",
+     "type": "判決(極東国際軍事裁判。本文転載)",
+     "title": "極東国際軍事裁判所判決 第10章 判定(HyperWar)",
+     "url": "https://www.ibiblio.org/hyperwar/PTO/IMTFE/IMTFE-10.html",
+     "title_en": "IMTFE Judgment, Chapter X, Verdicts (HyperWar)",
+     "type_en": "Judgment (International Military Tribunal for the Far East; text reprinted)"
+    }
+   ]
+  },
+  {
+   "id": "K37",
+   "name": "判事の意見は一つではなかった",
+   "type": "戦争の記録",
+   "claim_form": "数値・位置づけの誤解型",
+   "era": "昭和戦後",
+   "era_range": "1945–1989",
+   "fields": [
+    "歴史"
+   ],
+   "plain_summary": "11人の判事のうち5人が、多数意見とは別の意見を書きました。死刑を増やすべきだという意見もありました。",
+   "established": "ウェッブ裁判長は死刑より終身刑が望ましい場合があることや天皇の扱いに触れました。ハラニーリャ判事は一部の刑が軽すぎるとしました。ベルナール判事は手続きと天皇の不起訴を批判しました。\nレーリンク判事は5人を無罪、別の3人を死刑とすべきだとしました。パール判事は全員無罪としました。",
+   "antiquity_claim_status": "未確認",
+   "claim_note": "「反対したのはパール判事だけだった」と言われることがあります。(この言い方が実際にどこで使われているかは、まだ調べていません。)",
+   "actors": "11か国の判事",
+   "confidence": "確認済",
+   "caveats": "死刑の票差は判決書に書かれていません。広田弘毅は6対5とする文献がありますが、投票者は10人だったとする研究もあり、数え方が一致しません。",
+   "last_checked": "2026-12-13",
+   "history": [
+    [
+     "2026-12-13",
+     "新しく追加しました。"
+    ]
+   ],
+   "en": {
+    "name": "The judges were not of one mind",
+    "plain_summary": "Five of the eleven judges wrote separate opinions. One view was that more defendants should be executed.",
+    "established": "Webb referred to life sentences being preferable in cases and to the Emperor; Jaranilla found some sentences too light; Bernard criticised procedure and the failure to indict the Emperor.\nRöling would have acquitted five and executed three others; Pal would have acquitted all.",
+    "claim_note": "Some say only Pal dissented. (Where this is actually said has not been checked.)",
+    "actors": "Judges from eleven countries",
+    "caveats": "Vote counts are not in the judgment. Some say Hirota’s was 6–5, but another study says only ten judges voted.",
+    "era": "Postwar Shōwa",
+    "type": "Records of war",
+    "fields": [
+     "History"
+    ],
+    "claim_form": "Misunderstanding of numbers or position",
+    "confidence": "Confirmed",
+    "antiquity_claim_status": "Not confirmed",
+    "history": [
+     "Newly added."
+    ]
+   },
+   "sources": [
+    {
+     "id": "F282",
+     "type": "官公庁(米国)",
+     "title": "米国務省 FRUS 1948年第6巻 文書613(判決の報告)",
+     "url": "https://history.state.gov/historicaldocuments/frus1948v06/d613",
+     "title_en": "U.S. Department of State, FRUS 1948, vol. VI, document 613 (report on the judgment)",
+     "type_en": "Government office (United States)"
+    },
+    {
+     "id": "F281",
+     "type": "解説(筆者情報未確認)",
+     "title": "Diplomacy and Law「Tokyo Trials」解説",
+     "url": "https://www.diplomacyandlaw.com/post/tokyo-trials",
+     "title_en": "Diplomacy and Law, commentary on the Tokyo Trials",
+     "type_en": "Commentary (author not confirmed)"
+    },
+    {
+     "id": "F292",
+     "type": "書籍所収論文(抜粋のみ)",
+     "title": "広田弘毅の死刑判決を扱う章(Springer)",
+     "url": "https://link.springer.com/chapter/10.1007/978-981-96-5310-2_9",
+     "title_en": "Chapter dealing with Hirota’s death sentence (Springer)",
+     "type_en": "Paper in a book (excerpt only)"
+    },
+    {
+     "id": "F293",
+     "type": "学術論文(抜粋のみ)",
+     "title": "東京裁判の死刑票決に関する研究(清華中国法レビュー)",
+     "url": "https://tsinghuachinalawreview.law.tsinghua.edu.cn/UploadFiles/2022-11-18/hji1edujehu63zru.pdf?NC4gVENMUl8wOTAyX0NIRU5YaW55dS5wZGY=",
+     "title_en": "Study of the death penalty vote at the Tokyo tribunal (Tsinghua China Law Review)",
+     "type_en": "Academic paper (excerpt only)"
+    }
+   ]
+  },
+  {
+   "id": "K38",
+   "name": "東京裁判の判決にある南京の犠牲者数",
+   "type": "戦争の記録",
+   "claim_form": "数値・位置づけの誤解型",
+   "era": "昭和戦後",
+   "era_range": "1945–1989",
+   "fields": [
+    "歴史"
+   ],
+   "plain_summary": "判決の中には「20万人以上」と「10万人以上」の二つの書き方があります。片方だけを判決の数字とするのは不正確です。",
+   "established": "第8章は、最初の6週間に南京と周辺で殺された民間人と捕虜を20万人以上としています。第10章の松井石根の判定では10万人以上です。",
+   "antiquity_claim_status": "未確認",
+   "claim_note": "「東京裁判は南京の犠牲者を20万人と認定した」と言われることがあります。(この言い方が実際にどこで使われているかは、まだ調べていません。)",
+   "actors": "極東国際軍事裁判所",
+   "confidence": "要確認",
+   "caveats": "当時の法廷の認定であり、現在の歴史学の推計とは分けて考える必要があります。同じ判決文の中の記述なので、独立した出典は1系統です。",
+   "last_checked": "2026-12-13",
+   "history": [
+    [
+     "2026-12-13",
+     "新しく追加しました。"
+    ]
+   ],
+   "en": {
+    "name": "Victim figures for Nanjing in the Tokyo judgment",
+    "plain_summary": "The judgment contains both “over 200,000” and “upwards of 100,000”.",
+    "established": "Chapter VIII puts civilians and prisoners killed in and around Nanjing in the first six weeks at over 200,000; the Matsui verdict in Chapter X says upwards of 100,000.",
+    "claim_note": "Some say the tribunal determined the figure to be 200,000. (Where this is actually said has not been checked.)",
+    "actors": "The tribunal",
+    "caveats": "These were findings of the court at the time, distinct from current historical estimates. Both come from one document.",
+    "era": "Postwar Shōwa",
+    "type": "Records of war",
+    "fields": [
+     "History"
+    ],
+    "claim_form": "Misunderstanding of numbers or position",
+    "confidence": "Needs checking",
+    "antiquity_claim_status": "Not confirmed",
+    "history": [
+     "Newly added."
+    ]
+   },
+   "sources": [
+    {
+     "id": "F278",
+     "type": "判決(極東国際軍事裁判。本文転載)",
+     "title": "極東国際軍事裁判所判決 第8章 通例の戦争犯罪(HyperWar)",
+     "url": "https://www.ibiblio.org/hyperwar/PTO/IMTFE/IMTFE-8.html",
+     "title_en": "IMTFE Judgment, Chapter VIII, Conventional War Crimes (HyperWar)",
+     "type_en": "Judgment (International Military Tribunal for the Far East; text reprinted)"
+    },
+    {
+     "id": "F277",
+     "type": "判決(極東国際軍事裁判。本文転載)",
+     "title": "極東国際軍事裁判所判決 第10章 判定(HyperWar)",
+     "url": "https://www.ibiblio.org/hyperwar/PTO/IMTFE/IMTFE-10.html",
+     "title_en": "IMTFE Judgment, Chapter X, Verdicts (HyperWar)",
+     "type_en": "Judgment (International Military Tribunal for the Far East; text reprinted)"
+    }
+   ]
+  },
+  {
+   "id": "K39",
+   "name": "「モナコやルクセンブルクでも立ち上がった」はパール判事自身の言葉ではない",
+   "type": "戦争の記録",
+   "claim_form": "数値・位置づけの誤解型",
+   "era": "昭和戦後",
+   "era_range": "1945–1989",
+   "fields": [
+    "歴史"
+   ],
+   "plain_summary": "ハル・ノートをめぐる有名な一文は、パール判事が米国の著述家ノックの文章を引用したものです。",
+   "established": "中島岳志氏の論文によると、この一文はA.J.ノックの回想録(1943年)からの引用です。パール判事がこれを引いて米国の外交を批判したこと自体は事実です。",
+   "antiquity_claim_status": "未確認",
+   "claim_note": "「パール判事は、あの通告を受ければモナコでも武器を取ったと述べた」と言われることがあります。(この言い方が実際にどこで使われているかは、まだ調べていません。)",
+   "actors": "パール判事、A.J.ノック",
+   "confidence": "要確認",
+   "caveats": "確認した出典は1系統です。ノックの原著はまだ確認していません。",
+   "last_checked": "2026-12-13",
+   "history": [
+    [
+     "2026-12-13",
+     "新しく追加しました。"
+    ]
+   ],
+   "en": {
+    "name": "The “Monaco and Luxembourg” line was not Pal’s own",
+    "plain_summary": "The famous line about the Hull note is Pal quoting the American writer Albert Jay Nock.",
+    "established": "According to Nakajima it comes from Nock’s memoir (1943). Pal did cite it to criticise U.S. diplomacy.",
+    "claim_note": "Some attribute the line to Pal himself. (Where this is actually said has not been checked.)",
+    "actors": "Justice Pal, Albert Jay Nock",
+    "caveats": "Only one line of sources; Nock’s original has not been checked.",
+    "era": "Postwar Shōwa",
+    "type": "Records of war",
+    "fields": [
+     "History"
+    ],
+    "claim_form": "Misunderstanding of numbers or position",
+    "confidence": "Needs checking",
+    "antiquity_claim_status": "Not confirmed",
+    "history": [
+     "Newly added."
+    ]
+   },
+   "sources": [
+    {
+     "id": "F283",
+     "type": "学術誌(Asia-Pacific Journal: Japan Focus)",
+     "title": "中島岳志「東京裁判、パール判事、および修正主義的歴史歪曲」2011",
+     "url": "https://apjjf.org/2011/9/44/nakajima-takeshi/3627/article",
+     "title_en": "Nakajima Takeshi, “The Tokyo Tribunal, Justice Pal and the Revisionist Distortion of History”, 2011",
+     "type_en": "Academic journal (Asia-Pacific Journal: Japan Focus)"
+    }
+   ]
+  },
+  {
+   "id": "K40",
+   "name": "日本は東京裁判の何を受け入れたのか(平和条約第11条)",
+   "type": "戦争の記録",
+   "claim_form": "数値・位置づけの誤解型",
+   "era": "昭和戦後",
+   "era_range": "1945–1989",
+   "fields": [
+    "歴史"
+   ],
+   "plain_summary": "政府は、サンフランシスコ平和条約第11条で裁判(judgment)を受諾したと答弁しています。刑の執行だけを受け入れたとする解釈もあります。",
+   "established": "2006年の答弁書は、第11条で極東国際軍事裁判所の裁判を受諾しており、judgmentを「裁判」と訳すことに問題はないとしています。\n2015年の答弁書は、法的な議論があることを認めつつ、国と国との関係で異議を述べる立場にないとしています。",
+   "antiquity_claim_status": "未確認",
+   "claim_note": "「日本が受け入れたのは刑の言い渡しだけで、裁判の内容は受け入れていない」と言われることがあります。(この言い方が実際にどこで使われているかは、まだ調べていません。)",
+   "actors": "日本政府、国会議員",
+   "confidence": "要確認",
+   "caveats": "出典は政府の答弁書(1系統)です。条約解釈をめぐる研究はまだ調べていません。",
+   "last_checked": "2026-12-13",
+   "history": [
+    [
+     "2026-12-13",
+     "新しく追加しました。"
+    ]
+   ],
+   "en": {
+    "name": "What Japan accepted under Article 11 of the Peace Treaty",
+    "plain_summary": "The government states that Japan accepted the judgment. Another reading holds that only the sentences were accepted.",
+    "established": "A 2006 written answer says Japan accepted the tribunal’s judgment and that rendering it as “saiban” (trial) is not a problem.\nA 2015 answer acknowledges legal debate but says Japan is in no position to object in state-to-state relations.",
+    "claim_note": "Some say Japan accepted only the sentences. (Where this is actually said has not been checked.)",
+    "actors": "The Japanese government, Diet members",
+    "caveats": "Sources are government answers only; scholarship has not been surveyed.",
+    "era": "Postwar Shōwa",
+    "type": "Records of war",
+    "fields": [
+     "History"
+    ],
+    "claim_form": "Misunderstanding of numbers or position",
+    "confidence": "Needs checking",
+    "antiquity_claim_status": "Not confirmed",
+    "history": [
+     "Newly added."
+    ]
+   },
+   "sources": [
+    {
+     "id": "F288",
+     "type": "公的記録(国会答弁書)",
+     "title": "衆議院 答弁書 内閣衆質164第308号(2006年6月16日)",
+     "url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/b164308.htm",
+     "title_en": "House of Representatives, written answer 164-308 (16 June 2006)",
+     "type_en": "Public record (Government written answer)"
+    },
+    {
+     "id": "F289",
+     "type": "公的記録(国会答弁書)",
+     "title": "衆議院 答弁書 内閣衆質189第2号(2015年2月3日)",
+     "url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/b189002.htm",
+     "title_en": "House of Representatives, written answer 189-2 (3 February 2015)",
+     "type_en": "Public record (Government written answer)"
+    }
+   ]
+  },
+  {
+   "id": "K41",
+   "name": "パール判事は原爆投下を厳しく批判した",
+   "type": "戦争の記録",
+   "claim_form": "数値・位置づけの誤解型",
+   "era": "昭和戦後",
+   "era_range": "1945–1989",
+   "fields": [
+    "歴史"
+   ],
+   "plain_summary": "反対意見は、原爆使用の決定を、第一次大戦のドイツ皇帝や第二次大戦のナチス指導者の指令に近いものだと論じました。",
+   "established": "意見書は、太平洋戦争でそうした指令に近いものがあるとすれば原爆使用の決定だと述べています。米国の指導者を裁いた判決ではなく、反対意見の中の議論です。",
+   "antiquity_claim_status": "未確認",
+   "claim_note": "「東京裁判では原爆について誰も問題にしなかった」と言われることがあります。(この言い方が実際にどこで使われているかは、まだ調べていません。)",
+   "actors": "パール判事、米国政府",
+   "confidence": "確認済",
+   "caveats": "裁判所の多数意見の判断ではありません。",
+   "last_checked": "2026-12-13",
+   "history": [
+    [
+     "2026-12-13",
+     "新しく追加しました。"
+    ]
+   ],
+   "en": {
+    "name": "Justice Pal sharply criticised the atomic bombings",
+    "plain_summary": "His dissent likened the decision to use the bomb to directives of the German Emperor in the First World War and of Nazi leaders in the Second.",
+    "established": "He wrote that if anything in the Pacific war approached such directives, it was the decision to use the atomic bomb. This is argument in a dissent, not a verdict on U.S. leaders.",
+    "claim_note": "Some say nobody at the Tokyo trial raised the atomic bombs. (Where this is actually said has not been checked.)",
+    "actors": "Justice Pal, the U.S. government",
+    "caveats": "This was not the judgment of the majority.",
+    "era": "Postwar Shōwa",
+    "type": "Records of war",
+    "fields": [
+     "History"
+    ],
+    "claim_form": "Misunderstanding of numbers or position",
+    "confidence": "Confirmed",
+    "antiquity_claim_status": "Not confirmed",
+    "history": [
+     "Newly added."
+    ]
+   },
+   "sources": [
+    {
+     "id": "F290",
+     "type": "学術論文(抜粋のみ)",
+     "title": "パール反対意見の法と道徳に関する論文(ResearchGate掲載)",
+     "url": "https://www.researchgate.net/publication/371475280_For_the_Sake_of_Justice_Due_Debating_Law_and_Morality_in_Justice_Radhabinod_Pal's_Dissent_in_the_Tokyo_War_Crimes_Tribunal",
+     "title_en": "Paper on law and morality in Justice Pal’s dissent (on ResearchGate)",
+     "type_en": "Academic paper (excerpt only)"
+    },
+    {
+     "id": "F291",
+     "type": "政党機関紙",
+     "title": "The Militant 1948年12月13日「Judge in Tojo Trial Accuses Allies」",
+     "url": "https://www.marxists.org/history/etol/newspape/themilitant/1948/v12n50/tojo.htm",
+     "title_en": "The Militant, 13 December 1948, “Judge in Tojo Trial Accuses Allies”",
+     "type_en": "Party organ"
+    }
+   ]
+  },
+  {
+   "id": "K42",
+   "name": "東京裁判で裁かれたのは対米戦争だけではない",
+   "type": "戦争の記録",
+   "claim_form": "数値・位置づけの誤解型",
+   "era": "昭和戦後",
+   "era_range": "1945–1989",
+   "fields": [
+    "歴史"
+   ],
+   "plain_summary": "対ソ連や対フランス(仏領インドシナ)の戦争も裁かれ、有罪の訴因になりました。",
+   "established": "訴因33は対仏、35と36は対ソ連(国境での戦闘)の戦争です。東条英機と重光葵は33で、土肥原賢二と板垣征四郎は35と36で、平沼騏一郎は36で有罪とされました。\n起訴状の55の訴因のうち、有罪認定に使われたのは10件です。",
+   "antiquity_claim_status": "未確認",
+   "claim_note": "「東京裁判は太平洋戦争(対米戦争)を裁いた裁判だ」と言われることがあります。(この言い方が実際にどこで使われているかは、まだ調べていません。)",
+   "actors": "極東国際軍事裁判所、ソ連、フランス、被告",
+   "confidence": "確認済",
+   "caveats": "どの戦闘がどの訴因にあたるかは、起訴状での確認が残っています。",
+   "last_checked": "2026-12-13",
+   "history": [
+    [
+     "2026-12-13",
+     "新しく追加しました。"
+    ]
+   ],
+   "en": {
+    "name": "The Tokyo trial did not judge only the war against the United States",
+    "plain_summary": "War against the Soviet Union and France (Indochina) was also judged.",
+    "established": "Count 33 concerns France; Counts 35 and 36 the Soviet Union (border fighting). Tojo and Shigemitsu were convicted on 33, Doihara and Itagaki on 35 and 36, Hiranuma on 36.\nOf 55 counts only 10 appear in the guilty findings.",
+    "claim_note": "Some say it was a trial of the war against the United States. (Where this is actually said has not been checked.)",
+    "actors": "The tribunal, the Soviet Union, France, the defendants",
+    "caveats": "Which engagement each count covers still needs checking against the indictment.",
+    "era": "Postwar Shōwa",
+    "type": "Records of war",
+    "fields": [
+     "History"
+    ],
+    "claim_form": "Misunderstanding of numbers or position",
+    "confidence": "Confirmed",
+    "antiquity_claim_status": "Not confirmed",
+    "history": [
+     "Newly added."
+    ]
+   },
+   "sources": [
+    {
+     "id": "F277",
+     "type": "判決(極東国際軍事裁判。本文転載)",
+     "title": "極東国際軍事裁判所判決 第10章 判定(HyperWar)",
+     "url": "https://www.ibiblio.org/hyperwar/PTO/IMTFE/IMTFE-10.html",
+     "title_en": "IMTFE Judgment, Chapter X, Verdicts (HyperWar)",
+     "type_en": "Judgment (International Military Tribunal for the Far East; text reprinted)"
+    },
+    {
+     "id": "F287",
+     "type": "個人・団体サイトの解説",
+     "title": "History Room「IMTFE Sentences」",
+     "url": "https://history-room.co.uk/?p=447",
+     "title_en": "History Room, “IMTFE Sentences”",
+     "type_en": "Commentary (individual or group site)"
     }
    ]
   },

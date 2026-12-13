@@ -1,6 +1,6 @@
 # おとなでも間違う日本の伝統・歴史
 
-公開日: 2026-12-10 / 項目数: 108 (確認済 13・要確認 95・確認不可 0)
+公開日: 2026-12-13 / 項目数: 121 (確認済 22・要確認 99・確認不可 0)
 
 引用時は項目ID・確度・各項目の最終確認日を添えてください。確度の定義: 確認済=独立した複数の出典が一致、要確認=単一系統・本文未読・見解が分かれる、確認不可=裏付け未発見。
 
@@ -103,6 +103,19 @@
 - K07 シベリア抑留の人数 [昭和戦後・要確認] 最終確認日 2026-11-20
 - P05 おせち料理と雑煮 [昭和戦後・要確認] 最終確認日 2026-11-21
 - P06 バレンタインデー(女性から男性へチョコを贈る習慣) [昭和戦後・要確認] 最終確認日 2026-11-21
+- K30 東京裁判の「A級」は罪の重さの順位ではない [昭和戦後・確認済] 最終確認日 2026-12-13
+- K31 パール判事は南京の残虐行為を否定していない [昭和戦後・確認済] 最終確認日 2026-12-13
+- K32 パール判事の反対意見と「日本無罪論」 [昭和戦後・要確認] 最終確認日 2026-12-13
+- K33 東京裁判は真珠湾攻撃をどう裁いたか [昭和戦後・確認済] 最終確認日 2026-12-13
+- K34 死刑の7人は「A級の罪」だけで死刑になったのではない [昭和戦後・確認済] 最終確認日 2026-12-13
+- K35 松井石根は「虐殺を命令した罪」では無罪 [昭和戦後・確認済] 最終確認日 2026-12-13
+- K36 被告は28人、判決を受けたのは25人 [昭和戦後・確認済] 最終確認日 2026-12-13
+- K37 判事の意見は一つではなかった [昭和戦後・確認済] 最終確認日 2026-12-13
+- K38 東京裁判の判決にある南京の犠牲者数 [昭和戦後・要確認] 最終確認日 2026-12-13
+- K39 「モナコやルクセンブルクでも立ち上がった」はパール判事自身の言葉ではない [昭和戦後・要確認] 最終確認日 2026-12-13
+- K40 日本は東京裁判の何を受け入れたのか(平和条約第11条) [昭和戦後・要確認] 最終確認日 2026-12-13
+- K41 パール判事は原爆投下を厳しく批判した [昭和戦後・確認済] 最終確認日 2026-12-13
+- K42 東京裁判で裁かれたのは対米戦争だけではない [昭和戦後・確認済] 最終確認日 2026-12-13
 - H01 親学・「伝統的な子育て」 [平成以降・要確認] 最終確認日 2026-10-24
 - H02 御朱印 [平成以降・要確認] 最終確認日 2026-11-20
 - H03 手水の作法・参道の中央「正中」は神様の通り道 [平成以降・要確認] 最終確認日 2026-11-20
@@ -117,7 +130,7 @@
 
 ## English
 
-Traditions and History of Japan That Even Adults Get Wrong: a reference database of 108 items about common misconceptions on Japanese tradition and history, each with sources, a confidence mark (Confirmed / Needs checking / Not confirmable), caveats and a last-checked date. English text is a machine translation (by Claude) of the Japanese original and is in the en object of each item in data.json. Add ?lang=en to the page URL for the English view.
+Traditions and History of Japan That Even Adults Get Wrong: a reference database of 121 items about common misconceptions on Japanese tradition and history, each with sources, a confidence mark (Confirmed / Needs checking / Not confirmable), caveats and a last-checked date. English text is a machine translation (by Claude) of the Japanese original and is in the en object of each item in data.json. Add ?lang=en to the page URL for the English view.
 
 - G01 Toraijin and ancient immigrants [Ancient, Needs checking] last checked 2026-11-20
 - G02 The making of the Japanese people (genome research) [Ancient, Needs checking] last checked 2026-10-24
@@ -216,6 +229,19 @@ Traditions and History of Japan That Even Adults Get Wrong: a reference database
 - K07 The number of internees in Siberia [Postwar Shōwa, Needs checking] last checked 2026-11-20
 - P05 Osechi cuisine and zōni [Postwar Shōwa, Needs checking] last checked 2026-11-21
 - P06 Valentine’s Day (the custom of women giving chocolate to men) [Postwar Shōwa, Needs checking] last checked 2026-11-21
+- K30 “Class A” at the Tokyo trial is not a ranking of seriousness [Postwar Shōwa, Confirmed] last checked 2026-12-13
+- K31 Justice Pal did not deny the atrocities at Nanjing [Postwar Shōwa, Confirmed] last checked 2026-12-13
+- K32 Pal’s dissent and the “Japan is innocent” thesis [Postwar Shōwa, Needs checking] last checked 2026-12-13
+- K33 How the Tokyo judgment treated Pearl Harbor [Postwar Shōwa, Confirmed] last checked 2026-12-13
+- K34 The seven sentenced to death were not convicted of “Class A” crimes alone [Postwar Shōwa, Confirmed] last checked 2026-12-13
+- K35 Matsui Iwane was acquitted of ordering atrocities [Postwar Shōwa, Confirmed] last checked 2026-12-13
+- K36 28 defendants were indicted; 25 received judgment [Postwar Shōwa, Confirmed] last checked 2026-12-13
+- K37 The judges were not of one mind [Postwar Shōwa, Confirmed] last checked 2026-12-13
+- K38 Victim figures for Nanjing in the Tokyo judgment [Postwar Shōwa, Needs checking] last checked 2026-12-13
+- K39 The “Monaco and Luxembourg” line was not Pal’s own [Postwar Shōwa, Needs checking] last checked 2026-12-13
+- K40 What Japan accepted under Article 11 of the Peace Treaty [Postwar Shōwa, Needs checking] last checked 2026-12-13
+- K41 Justice Pal sharply criticised the atomic bombings [Postwar Shōwa, Confirmed] last checked 2026-12-13
+- K42 The Tokyo trial did not judge only the war against the United States [Postwar Shōwa, Confirmed] last checked 2026-12-13
 - H01 Oyagaku and “traditional child-rearing” [Heisei and after, Needs checking] last checked 2026-10-24
 - H02 Goshuin (temple and shrine seals) [Heisei and after, Needs checking] last checked 2026-11-20
 - H03 Temizu etiquette, and the center of the approach (seichū) as the path of the gods [Heisei and after, Needs checking] last checked 2026-11-20
