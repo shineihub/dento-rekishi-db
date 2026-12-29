@@ -1,5 +1,5 @@
 {
- "retrieved": "2026-12-13",
+ "retrieved": "2026-12-29",
  "glossary": {
   "上知令": {
    "reading": "あげちれい",
@@ -10687,6 +10687,912 @@
      "url": "https://nishinomiya-ebisu.com/ebisudb/",
      "title_en": "Nishinomiya Shrine, “Ebisu Belief Source Booklet”",
      "type_en": "Official view (the party concerned)"
+    }
+   ]
+  },
+  {
+   "id": "N01",
+   "name": "虫の声を楽しむのは日本人だけではない",
+   "type": "「日本だけ」の検証",
+   "claim_form": "固有・純粋型への反証",
+   "era": "年代不明",
+   "era_range": "時期を確認できず",
+   "fields": [
+    "文化",
+    "習慣"
+   ],
+   "plain_summary": "中国にも、鳴き声を楽しむために虫を飼う古い文化があります。「脳の処理がちがう」という説は、まだ確かとはいえません。",
+   "established": "中国では古くからコオロギを鳴き声のために飼い、唐の時代にはかごで飼って楽しんだと伝えられます。日本にも千年以上前からの虫を飼う文化があります。\n脳の研究では、2016年の実験(分析対象33人)が日本語母語話者との違いを報告しました。一方、八田とDimondの比較実験では、動物の声の処理に日本人と英語話者の差は見られませんでした。",
+   "antiquity_claim_status": "未確認",
+   "claim_note": "「虫の声を心地よく聞くのは日本人(とポリネシア人)だけ」と言われることがあります。",
+   "actors": "角田晃一ほか、八田、Dimond",
+   "confidence": "要確認",
+   "caveats": "2016年の研究は、参加者の半数以上が分析から除かれ、非母語話者は13人でした。八田らの実験は動物の声が対象で、虫の音ではなく、抄録だけを確認しました。「感じ方の文化」と「脳の処理」は別の問題です。",
+   "last_checked": "2026-12-29",
+   "history": [
+    [
+     "2026-12-29",
+     "新しく追加しました。"
+    ]
+   ],
+   "en": {
+    "name": "Japanese people are not the only ones who enjoy singing insects",
+    "plain_summary": "China also has an old culture of keeping insects for their song. The idea that Japanese brains process the sound differently is not settled.",
+    "established": "In China crickets have long been kept for their song, and keeping them in cages is traced to the Tang dynasty. Japan has had a pet insect culture for over a thousand years.\nA 2016 experiment (33 people analysed) reported a difference for native Japanese speakers. A comparison by Hatta and Dimond found no difference between Japanese and English speakers in processing animal sounds.",
+    "claim_note": "It is sometimes said that only Japanese (and Polynesian) people hear insect sounds as pleasant.",
+    "actors": "Tsunoda et al., Hatta, Dimond",
+    "caveats": "In the 2016 study more than half of the volunteers were excluded and only 13 were non-native speakers. The Hatta experiment used animal sounds, not insects, and only the abstract was read. Cultural appreciation and brain processing are separate questions.",
+    "era": "Date unknown",
+    "type": "Checking “only in Japan” claims",
+    "fields": [
+     "Culture",
+     "Customs"
+    ],
+    "claim_form": "Rebuttal of the “unique and pure” type",
+    "confidence": "Needs checking",
+    "antiquity_claim_status": "Not confirmed",
+    "history": [
+     "Newly added."
+    ]
+   },
+   "sources": [
+    {
+     "id": "F294",
+     "type": "百科事典(Wikipedia英語版)",
+     "title": "ペットとしてのコオロギ",
+     "url": "https://en.wikipedia.org/wiki/Crickets_as_pets",
+     "title_en": "Crickets as pets",
+     "type_en": "Encyclopedia (English Wikipedia)"
+    },
+    {
+     "id": "F295",
+     "type": "報道・解説記事",
+     "title": "上海日報:闘蟋の季節",
+     "url": "https://www.pressreader.com/china/shanghai-daily/20180908/281547996779283",
+     "title_en": "Shanghai Daily: season for cricket fighting",
+     "type_en": "News or explanatory article"
+    },
+    {
+     "id": "F296",
+     "type": "学術論文",
+     "title": "角田晃一ほか:日本語母語話者と非母語話者の音の処理(近赤外分光法)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4898151",
+     "title_en": "Tsunoda et al.: NIRS study of sound processing in native and non-native Japanese speakers",
+     "type_en": "Academic paper"
+    },
+    {
+     "id": "F297",
+     "type": "学術論文(抄録のみ)",
+     "title": "八田・Dimond:日本人は動物の声を主に左半球で処理するか",
+     "url": "https://cogpsy.educ.kyoto-u.ac.jp/psychologia/ab/2231.htm",
+     "title_en": "Hatta & Dimond: Do Japanese predominantly process animal sounds in their left hemisphere?",
+     "type_en": "Academic paper (abstract only)"
+    },
+    {
+     "id": "F298",
+     "type": "解説サイト(専門機関ではない)",
+     "title": "日本語学習ブログ:虫の声(ネット記事の説を紹介)",
+     "url": "https://www.japonin.com/free-learning-tools/teachers-blog/85-insect-sounds.html",
+     "title_en": "Japanese-learning blog on insect sounds (reporting an internet claim)",
+     "type_en": "Explanatory website (not a specialist body)"
+    }
+   ]
+  },
+  {
+   "id": "N02",
+   "name": "花を見て楽しむ宴は中国にもつながる",
+   "type": "「日本だけ」の検証",
+   "claim_form": "固有・純粋型への反証",
+   "era": "年代不明",
+   "era_range": "時期を確認できず",
+   "fields": [
+    "文化",
+    "歴史"
+   ],
+   "plain_summary": "日本の宮廷の花の行事は中国に由来し、はじめは梅や桃の花が中心でした。",
+   "established": "8世紀の宮廷や貴族の春の遊びは中国に起源があり、愛でた花は中国から伝わった梅や桃でした。のちの平安時代に、しだいに桜が中心になりました。桜の下の宴は日本で発展した形です。",
+   "antiquity_claim_status": "未確認",
+   "claim_note": "「花見は日本だけの文化」と言われることがあります。(この言い方が実際にどこで使われているかは、まだ調べていません。)",
+   "actors": "特定の人物・組織はありません",
+   "confidence": "要確認",
+   "caveats": "出典は1系統です。「桜の下で宴を開く」形そのものが他国にないかは調べていません。",
+   "last_checked": "2026-12-29",
+   "history": [
+    [
+     "2026-12-29",
+     "新しく追加しました。"
+    ]
+   ],
+   "en": {
+    "name": "Flower-viewing feasts have roots in China",
+    "plain_summary": "Court flower-viewing in Japan came from China, and at first centred on plum and peach blossoms.",
+    "established": "The spring pastime of the eighth-century court had its origins in China, and the flowers admired were plum and peach brought from China. Cherry gradually took their place in the Heian period. The feast under cherry trees developed in Japan.",
+    "claim_note": "It is sometimes said that flower viewing is a uniquely Japanese culture. (Where this is actually said has not been checked.)",
+    "actors": "No particular person or organization",
+    "caveats": "Only one line of sources. Whether the cherry-blossom picnic itself exists elsewhere was not checked.",
+    "era": "Date unknown",
+    "type": "Checking “only in Japan” claims",
+    "fields": [
+     "Culture",
+     "History"
+    ],
+    "claim_form": "Rebuttal of the “unique and pure” type",
+    "confidence": "Needs checking",
+    "antiquity_claim_status": "Not confirmed",
+    "history": [
+     "Newly added."
+    ]
+   },
+   "sources": [
+    {
+     "id": "F299",
+     "type": "報道・解説記事",
+     "title": "nippon.com:花見の歴史",
+     "url": "https://www.nippon.com/en/japan-topics/g00833/",
+     "title_en": "nippon.com: the history of hanami",
+     "type_en": "News or explanatory article"
+    }
+   ]
+  },
+  {
+   "id": "N03",
+   "name": "擬音語・擬態語が豊かなのは日本語だけではない",
+   "type": "「日本だけ」の検証",
+   "claim_form": "固有・純粋型への反証",
+   "era": "年代不明",
+   "era_range": "時期を確認できず",
+   "fields": [
+    "文化"
+   ],
+   "plain_summary": "韓国語も擬音語・擬態語を多く使い、作り方もよく似ています。",
+   "established": "1995年の言語学の論文は、韓国語と日本語がどちらも擬態語を広く使い、音の交替や繰り返しで表現を広げる点がよく似ていると述べています。",
+   "antiquity_claim_status": "未確認",
+   "claim_note": "「オノマトペが豊かなのは日本語だけ」と言われることがあります。(この言い方が実際にどこで使われているかは、まだ調べていません。)",
+   "actors": "Garrigues(研究者)",
+   "confidence": "要確認",
+   "caveats": "論文は抄録だけを確認しました。言語どうしの語の数は比べていません。",
+   "last_checked": "2026-12-29",
+   "history": [
+    [
+     "2026-12-29",
+     "新しく追加しました。"
+    ]
+   ],
+   "en": {
+    "name": "Japanese is not the only language rich in mimetic words",
+    "plain_summary": "Korean also uses many mimetic words, formed in very similar ways.",
+    "established": "A 1995 linguistics article says both Korean and Japanese make extensive use of mimetic adverbs and extend them by sound alternation and reduplication.",
+    "claim_note": "It is sometimes said that only Japanese is rich in onomatopoeia. (Where this is actually said has not been checked.)",
+    "actors": "Garrigues (researcher)",
+    "caveats": "Only the abstract was read. The number of words was not compared.",
+    "era": "Date unknown",
+    "type": "Checking “only in Japan” claims",
+    "fields": [
+     "Culture"
+    ],
+    "claim_form": "Rebuttal of the “unique and pure” type",
+    "confidence": "Needs checking",
+    "antiquity_claim_status": "Not confirmed",
+    "history": [
+     "Newly added."
+    ]
+   },
+   "sources": [
+    {
+     "id": "F300",
+     "type": "学術論文(抄録のみ)",
+     "title": "Garrigues:韓国語と日本語の擬態語の類似(Studies in Language, 1995)",
+     "url": "https://benjamins.com/catalog/sl.19.2.03gar",
+     "title_en": "Garrigues: Mimetic parallels in Korean and Japanese (Studies in Language, 1995)",
+     "type_en": "Academic paper (abstract only)"
+    }
+   ]
+  },
+  {
+   "id": "N04",
+   "name": "「甘え」のような気持ちは日本以外にもある",
+   "type": "「日本だけ」の検証",
+   "claim_form": "固有・純粋型への反証",
+   "era": "年代不明",
+   "era_range": "時期を確認できず",
+   "fields": [
+    "文化"
+   ],
+   "plain_summary": "「甘え」は日本語の言葉ですが、似た気持ちや行動は日本以外でも確認されています。",
+   "established": "米国と日本を比べた研究などで、甘えに結びつく気持ちや行動は日本以外にもあると報告されています。ほかの言語には、ぴったりの一語がないことがあります。",
+   "antiquity_claim_status": "未確認",
+   "claim_note": "「甘えは日本人特有の心理」と言われることがあります。(この言い方が実際にどこで使われているかは、まだ調べていません。)",
+   "actors": "土居健郎が注目した概念。新谷ほかの比較研究",
+   "confidence": "要確認",
+   "caveats": "2つの出典は同じ研究の流れによるため、独立した一致とは数えていません。",
+   "last_checked": "2026-12-29",
+   "history": [
+    [
+     "2026-12-29",
+     "新しく追加しました。"
+    ]
+   ],
+   "en": {
+    "name": "Feelings like amae exist outside Japan too",
+    "plain_summary": "Amae is a Japanese word, but similar feelings and behaviour are found elsewhere.",
+    "established": "Research comparing Japan and the United States reports that feelings and behaviour linked to amae also occur outside Japan, though other languages may lack a single word.",
+    "claim_note": "It is sometimes said that amae is a psychology peculiar to Japanese people. (Where this is actually said has not been checked.)",
+    "actors": "A concept highlighted by Takeo Doi; comparative work by Niiya and colleagues",
+    "caveats": "The two sources rest on the same line of research, so they are not counted as independent.",
+    "era": "Date unknown",
+    "type": "Checking “only in Japan” claims",
+    "fields": [
+     "Culture"
+    ],
+    "claim_form": "Rebuttal of the “unique and pure” type",
+    "confidence": "Needs checking",
+    "antiquity_claim_status": "Not confirmed",
+    "history": [
+     "Newly added."
+    ]
+   },
+   "sources": [
+    {
+     "id": "F301",
+     "type": "報道・解説記事",
+     "title": "Science News:甘えの研究",
+     "url": "https://www.sciencenews.org/?p=28941",
+     "title_en": "Science News: research on amae",
+     "type_en": "News or explanatory article"
+    },
+    {
+     "id": "F302",
+     "type": "学術論文",
+     "title": "Marshall:日本の恋愛関係における愛着と甘え",
+     "url": "https://bura.brunel.ac.uk/bitstream/2438/6477/7/Fulltext.pdf",
+     "title_en": "Marshall: Attachment and amae in Japanese romantic relationships",
+     "type_en": "Academic paper"
+    }
+   ]
+  },
+  {
+   "id": "N05",
+   "name": "肩こりは日本人だけの不調ではない",
+   "type": "「日本だけ」の検証",
+   "claim_form": "固有・純粋型への反証",
+   "era": "年代不明",
+   "era_range": "時期を確認できず",
+   "fields": [
+    "習慣"
+   ],
+   "plain_summary": "「肩こり」は日本語の呼び名ですが、首や肩の痛み・違和感は世界中でみられます。",
+   "established": "2022年の日本の研究は、肩こり(首や肩まわりの痛みや不快感)を、世界中でよくみられる慢性の不調だと説明しています。",
+   "antiquity_claim_status": "未確認",
+   "claim_note": "「肩がこるのは日本人だけ」と言われることがあります。(この言い方が実際にどこで使われているかは、まだ調べていません。)",
+   "actors": "恩田ほか(研究者)",
+   "confidence": "要確認",
+   "caveats": "出典は論文の抄録1本です。健康の相談は医療機関へ。",
+   "last_checked": "2026-12-29",
+   "history": [
+    [
+     "2026-12-29",
+     "新しく追加しました。"
+    ]
+   ],
+   "en": {
+    "name": "Stiff shoulders are not an ailment of Japanese people only",
+    "plain_summary": "Katakori is a Japanese word, but neck and shoulder discomfort is found worldwide.",
+    "established": "A 2022 Japanese study describes katakori (pain or discomfort around the neck and shoulders) as a common chronic condition worldwide.",
+    "claim_note": "It is sometimes said that only Japanese people get stiff shoulders. (Where this is actually said has not been checked.)",
+    "actors": "Onda and colleagues (researchers)",
+    "caveats": "The only source is one abstract. For health concerns consult a medical professional.",
+    "era": "Date unknown",
+    "type": "Checking “only in Japan” claims",
+    "fields": [
+     "Customs"
+    ],
+    "claim_form": "Rebuttal of the “unique and pure” type",
+    "confidence": "Needs checking",
+    "antiquity_claim_status": "Not confirmed",
+    "history": [
+     "Newly added."
+    ]
+   },
+   "sources": [
+    {
+     "id": "F303",
+     "type": "学術論文(抄録のみ)",
+     "title": "恩田ほか:病院職員の肩こりの臨床的特徴(2022)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35660659/",
+     "title_en": "Onda et al.: Clinical features of katakori in hospital workers (2022)",
+     "type_en": "Academic paper (abstract only)"
+    }
+   ]
+  },
+  {
+   "id": "N06",
+   "name": "生徒が学校を掃除するのは日本だけではない",
+   "type": "「日本だけ」の検証",
+   "claim_form": "固有・純粋型への反証",
+   "era": "年代不明",
+   "era_range": "時期を確認できず",
+   "fields": [
+    "習慣"
+   ],
+   "plain_summary": "台湾、韓国、シンガポールにも、生徒が掃除をする学校があります。",
+   "established": "台湾や韓国にも生徒の掃除が根づいていると報じられています。シンガポールは、小学校から短期大学までの生徒に、毎日の教室などの掃除を求めています。",
+   "antiquity_claim_status": "未確認",
+   "claim_note": "「子どもが学校を掃除するのは日本だけ」と言われることがあります。(この言い方が実際にどこで使われているかは、まだ調べていません。)",
+   "actors": "特定の人物・組織はありません",
+   "confidence": "確認済",
+   "caveats": "掃除の時間や教育上の位置づけは国ごとに違います。",
+   "last_checked": "2026-12-29",
+   "history": [
+    [
+     "2026-12-29",
+     "新しく追加しました。"
+    ]
+   ],
+   "en": {
+    "name": "Japan is not the only place where pupils clean their schools",
+    "plain_summary": "Pupils also clean schools in Taiwan, South Korea and Singapore.",
+    "established": "The practice is reported to have taken root in Taiwan and South Korea. Singapore requires students from primary school to junior college to clean classrooms and other areas daily.",
+    "claim_note": "It is sometimes said that only Japanese children clean their schools. (Where this is actually said has not been checked.)",
+    "actors": "No particular person or organization",
+    "caveats": "The time spent and the educational role differ from country to country.",
+    "era": "Date unknown",
+    "type": "Checking “only in Japan” claims",
+    "fields": [
+     "Customs"
+    ],
+    "claim_form": "Rebuttal of the “unique and pure” type",
+    "confidence": "Confirmed",
+    "antiquity_claim_status": "Not confirmed",
+    "history": [
+     "Newly added."
+    ]
+   },
+   "sources": [
+    {
+     "id": "F304",
+     "type": "報道・解説記事",
+     "title": "Mic:日本の生徒の掃除",
+     "url": "https://www.mic.com/articles/118030/look-at-what-students-in-japan-are-doing-that-the-u-s-would-never-consider",
+     "title_en": "Mic: what students in Japan do",
+     "type_en": "News or explanatory article"
+    },
+    {
+     "id": "F305",
+     "type": "解説サイト(専門機関ではない)",
+     "title": "Teacher Toolkit:片づけの時間",
+     "url": "https://www.teachertoolkit.co.uk/2017/02/20/tidy-up-time/",
+     "title_en": "Teacher Toolkit: Tidy up time",
+     "type_en": "Explanatory website (not a specialist body)"
+    }
+   ]
+  },
+  {
+   "id": "N07",
+   "name": "家で靴を脱ぐのは日本だけではない",
+   "type": "「日本だけ」の検証",
+   "claim_form": "固有・純粋型への反証",
+   "era": "年代不明",
+   "era_range": "時期を確認できず",
+   "fields": [
+    "習慣",
+    "マナー"
+   ],
+   "plain_summary": "韓国、トルコ、北欧など、多くの地域で家の中では靴を脱ぎます。",
+   "established": "韓国では家に入る前に靴を脱ぎます。アジアの多くの国、トルコ、北欧、東欧などでも、家で靴を脱ぐ習慣があります。",
+   "antiquity_claim_status": "未確認",
+   "claim_note": "「靴を脱いで家に上がるのは日本の文化」と、日本だけのように語られることがあります。(この言い方が実際にどこで使われているかは、まだ調べていません。)",
+   "actors": "特定の人物・組織はありません",
+   "confidence": "確認済",
+   "caveats": "玄関のつくりや、脱ぐ場所の決まりは地域で違います。",
+   "last_checked": "2026-12-29",
+   "history": [
+    [
+     "2026-12-29",
+     "新しく追加しました。"
+    ]
+   ],
+   "en": {
+    "name": "Japan is not the only place where shoes come off at home",
+    "plain_summary": "People take shoes off indoors in Korea, Turkey, the Nordic countries and many other places.",
+    "established": "In Korea shoes are removed before entering a home. The custom is also found in many Asian countries, Turkey, the Nordic countries and Eastern Europe.",
+    "claim_note": "Taking shoes off indoors is sometimes told as if it were Japanese alone. (Where this is actually said has not been checked.)",
+    "actors": "No particular person or organization",
+    "caveats": "Entrance design and rules about where to remove shoes differ by region.",
+    "era": "Date unknown",
+    "type": "Checking “only in Japan” claims",
+    "fields": [
+     "Customs",
+     "Manners"
+    ],
+    "claim_form": "Rebuttal of the “unique and pure” type",
+    "confidence": "Confirmed",
+    "antiquity_claim_status": "Not confirmed",
+    "history": [
+     "Newly added."
+    ]
+   },
+   "sources": [
+    {
+     "id": "F306",
+     "type": "百科事典(Wikipedia英語版)",
+     "title": "家や礼拝の場で靴を脱ぐ習慣",
+     "url": "https://en.wikipedia.org/wiki/Tradition_of_removing_shoes_in_the_home_and_houses_of_worship",
+     "title_en": "Tradition of removing shoes in the home and houses of worship",
+     "type_en": "Encyclopedia (English Wikipedia)"
+    },
+    {
+     "id": "F307",
+     "type": "報道・解説記事",
+     "title": "コリア・タイムズ寄稿:足元に注意",
+     "url": "https://www.koreatimes.co.kr/www/opinion/2024/10/638_223952.html",
+     "title_en": "The Korea Times column: Watch your feet!",
+     "type_en": "News or explanatory article"
+    }
+   ]
+  },
+  {
+   "id": "N08",
+   "name": "麺をすする食べ方は日本だけではない",
+   "type": "「日本だけ」の検証",
+   "claim_form": "固有・純粋型への反証",
+   "era": "年代不明",
+   "era_range": "時期を確認できず",
+   "fields": [
+    "マナー"
+   ],
+   "plain_summary": "中国やベトナムでも、麺をすする音は失礼とされないといわれます。",
+   "established": "旅行・食の解説記事は、日本、中国、ベトナムを、麺をすすっても失礼とされない国に挙げています。",
+   "antiquity_claim_status": "未確認",
+   "claim_note": "「麺をすするのは日本だけ」と言われることがあります。(この言い方が実際にどこで使われているかは、まだ調べていません。)",
+   "actors": "特定の人物・組織はありません",
+   "confidence": "要確認",
+   "caveats": "専門的な調査ではなく、解説記事1本です。すする強さや受け止め方には差があります。",
+   "last_checked": "2026-12-29",
+   "history": [
+    [
+     "2026-12-29",
+     "新しく追加しました。"
+    ]
+   ],
+   "en": {
+    "name": "Slurping noodles is not only Japanese",
+    "plain_summary": "Slurping noodles is said not to be rude in China and Vietnam either.",
+    "established": "A travel and food article names Japan, China and Vietnam as countries where slurping noodles is not considered rude.",
+    "claim_note": "It is sometimes said that only Japanese people slurp noodles. (Where this is actually said has not been checked.)",
+    "actors": "No particular person or organization",
+    "caveats": "One general article, not a specialist study. How loud and how acceptable varies.",
+    "era": "Date unknown",
+    "type": "Checking “only in Japan” claims",
+    "fields": [
+     "Manners"
+    ],
+    "claim_form": "Rebuttal of the “unique and pure” type",
+    "confidence": "Needs checking",
+    "antiquity_claim_status": "Not confirmed",
+    "history": [
+     "Newly added."
+    ]
+   },
+   "sources": [
+    {
+     "id": "F308",
+     "type": "解説サイト(専門機関ではない)",
+     "title": "Islands:スープをすする音はなぜ米国で失礼か",
+     "url": "https://www.islands.com/2180897/why-rude-slurp-soup-us-not-other-countries/",
+     "title_en": "Islands: why it is rude to slurp soup in the US",
+     "type_en": "Explanatory website (not a specialist body)"
+    }
+   ]
+  },
+  {
+   "id": "N09",
+   "name": "元号の公的使用は漢字文化圏では日本だけとされる",
+   "type": "「日本だけ」の検証",
+   "claim_form": "固有・純粋型",
+   "era": "年代不明",
+   "era_range": "時期を確認できず",
+   "fields": [
+    "歴史",
+    "習慣"
+   ],
+   "plain_summary": "中国に始まる元号を採り入れた国のうち、今も使うのは日本だけとされます。",
+   "established": "元号は中国で始まり、朝鮮、ベトナム、日本に広がりました。百科事典と報道は、今も使っているのは日本だけだと説明しています。",
+   "antiquity_claim_status": "未確認",
+   "claim_note": "「元号があるのは日本だけ」と言われることがあります。(この言い方が実際にどこで使われているかは、まだ調べていません。)",
+   "actors": "特定の人物・組織はありません",
+   "confidence": "要確認",
+   "caveats": "台湾の民国紀元など、独自の年の数え方はほかにもあります。「ほかにない」ことの確認には限界があるため、要確認にしています。",
+   "last_checked": "2026-12-29",
+   "history": [
+    [
+     "2026-12-29",
+     "新しく追加しました。"
+    ]
+   ],
+   "en": {
+    "name": "Japan is described as the only Sinosphere country still using era names",
+    "plain_summary": "Of the countries that adopted Chinese-style era names, Japan is described as the only one still using them.",
+    "established": "Era names began in China and spread to Korea, Vietnam and Japan. An encyclopedia and a newspaper say only Japan still uses them.",
+    "claim_note": "It is sometimes said that only Japan has era names. (Where this is actually said has not been checked.)",
+    "actors": "No particular person or organization",
+    "caveats": "Other year-numbering systems exist, such as Taiwan’s Minguo calendar. Absence is hard to prove, so this stays “Needs checking”.",
+    "era": "Date unknown",
+    "type": "Checking “only in Japan” claims",
+    "fields": [
+     "History",
+     "Customs"
+    ],
+    "claim_form": "“Unique and pure” type",
+    "confidence": "Needs checking",
+    "antiquity_claim_status": "Not confirmed",
+    "history": [
+     "Newly added."
+    ]
+   },
+   "sources": [
+    {
+     "id": "F309",
+     "type": "百科事典(Wikipedia英語版)",
+     "title": "日本の元号",
+     "url": "https://en.wikipedia.org/wiki/Japanese_era_name",
+     "title_en": "Japanese era name",
+     "type_en": "Encyclopedia (English Wikipedia)"
+    },
+    {
+     "id": "F310",
+     "type": "報道・解説記事",
+     "title": "SCMP:改元を前に中国の元号を振り返る",
+     "url": "https://www.scmp.com/magazines/post-magazine/short-reads/article/3007738/japan-prepares-mark-end-era-look-back-how-china",
+     "title_en": "SCMP: a look back at Chinese era names",
+     "type_en": "News or explanatory article"
+    }
+   ]
+  },
+  {
+   "id": "N10",
+   "name": "金継ぎは日本の技法とされるが、器の修理は他国にもある",
+   "type": "「日本だけ」の検証",
+   "claim_form": "固有・純粋型",
+   "era": "年代不明",
+   "era_range": "時期を確認できず",
+   "fields": [
+    "文化",
+    "歴史"
+   ],
+   "plain_summary": "金で継ぐ技法は歴史的に日本だけとする解説があります。中国には金属の留め具で直す方法がありました。",
+   "established": "解説記事は、金継ぎは歴史的に日本だけで行われたとし、中国や朝鮮から来た器にも使われたと述べています。同じ記事は、中国では金属の鎹(かすがい)で直す方法があったことも紹介しています。",
+   "antiquity_claim_status": "未確認",
+   "claim_note": "「壊れた器を直して大切にするのは日本だけ」と言われることがあります。(この言い方が実際にどこで使われているかは、まだ調べていません。)",
+   "actors": "特定の人物・組織はありません",
+   "confidence": "要確認",
+   "caveats": "出典は1本です。技法の独自性と、修理して使う心は分けて考えます。",
+   "last_checked": "2026-12-29",
+   "history": [
+    [
+     "2026-12-29",
+     "新しく追加しました。"
+    ]
+   ],
+   "en": {
+    "name": "Kintsugi is described as Japanese, but pottery repair exists elsewhere",
+    "plain_summary": "One account says gold repair was historically Japanese only. China repaired pottery with metal staples.",
+    "established": "An article says kintsugi was historically practised only in Japan, including on pieces from China and Korea. It also describes the Chinese method of repair with metal staples.",
+    "claim_note": "It is sometimes said that only Japan mends and treasures broken pottery. (Where this is actually said has not been checked.)",
+    "actors": "No particular person or organization",
+    "caveats": "Only one source. The uniqueness of a technique and the wish to mend are separate matters.",
+    "era": "Date unknown",
+    "type": "Checking “only in Japan” claims",
+    "fields": [
+     "Culture",
+     "History"
+    ],
+    "claim_form": "“Unique and pure” type",
+    "confidence": "Needs checking",
+    "antiquity_claim_status": "Not confirmed",
+    "history": [
+     "Newly added."
+    ]
+   },
+   "sources": [
+    {
+     "id": "F311",
+     "type": "報道・解説記事",
+     "title": "Artsy:金で器を繕う日本の伝統",
+     "url": "https://www.artsy.net/article/artsy-editorial-centuries-old-japanese-tradition-mending-broken-ceramics-gold",
+     "title_en": "Artsy: the Japanese tradition of mending ceramics with gold",
+     "type_en": "News or explanatory article"
+    }
+   ]
+  },
+  {
+   "id": "N11",
+   "name": "四季があるのは日本だけではない",
+   "type": "「日本だけ」の検証",
+   "claim_form": "固有・純粋型への反証",
+   "era": "年代不明",
+   "era_range": "時期を確認できず",
+   "fields": [
+    "文化"
+   ],
+   "plain_summary": "韓国の気象庁も、韓国は四季がはっきりしていると説明しています。",
+   "established": "韓国気象庁は、韓国は温帯にあり、四つの季節がはっきりしていると説明しています。",
+   "antiquity_claim_status": "未確認",
+   "claim_note": "「四季があるのは日本だけ」と言われることがあります。(この言い方が実際にどこで使われているかは、まだ調べていません。)",
+   "actors": "特定の人物・組織はありません",
+   "confidence": "要確認",
+   "caveats": "確認した出典は韓国の1件です。季節の感じ方や行事は地域ごとに違います。",
+   "last_checked": "2026-12-29",
+   "history": [
+    [
+     "2026-12-29",
+     "新しく追加しました。"
+    ]
+   ],
+   "en": {
+    "name": "Japan is not the only country with four seasons",
+    "plain_summary": "Korea’s weather agency also says Korea has four distinct seasons.",
+    "established": "The Korea Meteorological Administration says the Republic of Korea lies in the temperate zone with four distinct seasons.",
+    "claim_note": "It is sometimes said that only Japan has four seasons. (Where this is actually said has not been checked.)",
+    "actors": "No particular person or organization",
+    "caveats": "Only one source, on Korea, was opened. How seasons are felt and marked differs by place.",
+    "era": "Date unknown",
+    "type": "Checking “only in Japan” claims",
+    "fields": [
+     "Culture"
+    ],
+    "claim_form": "Rebuttal of the “unique and pure” type",
+    "confidence": "Needs checking",
+    "antiquity_claim_status": "Not confirmed",
+    "history": [
+     "Newly added."
+    ]
+   },
+   "sources": [
+    {
+     "id": "F312",
+     "type": "公的機関",
+     "title": "韓国気象庁:韓国の気候",
+     "url": "https://www.weather.go.kr/neng/biz/climate/climate-of-korea.do",
+     "title_en": "Korea Meteorological Administration: climate of Korea",
+     "type_en": "Public agency"
+    }
+   ]
+  },
+  {
+   "id": "N12",
+   "name": "食事の前の言葉や祈りは日本以外にもある",
+   "type": "「日本だけ」の検証",
+   "claim_form": "固有・純粋型への反証",
+   "era": "年代不明",
+   "era_range": "時期を確認できず",
+   "fields": [
+    "習慣",
+    "マナー",
+    "宗教"
+   ],
+   "plain_summary": "韓国には食前の決まった言葉があり、多くの宗教には食前の祈りがあります。",
+   "established": "韓国では食べる前に「チャル モッケッスムニダ」(よく食べます)と言います。キリスト教、ユダヤ教、イスラム教、ヒンドゥー教などにも食事の祈りがあります。",
+   "antiquity_claim_status": "未確認",
+   "claim_note": "「食事に感謝する言葉があるのは日本だけ」と言われることがあります。(この言い方が実際にどこで使われているかは、まだ調べていません。)",
+   "actors": "特定の人物・組織はありません",
+   "confidence": "確認済",
+   "caveats": "言葉の意味合いや、誰に向けるかは同じではありません。",
+   "last_checked": "2026-12-29",
+   "history": [
+    [
+     "2026-12-29",
+     "新しく追加しました。"
+    ]
+   ],
+   "en": {
+    "name": "Words and prayers before meals exist outside Japan",
+    "plain_summary": "Korea has a set phrase before meals, and many religions have mealtime prayers.",
+    "established": "In Korea people say “jal meokgetseumnida” (I will eat well) before eating. Christianity, Judaism, Islam, Hinduism and others have mealtime prayers.",
+    "claim_note": "It is sometimes said that only Japan has words of thanks for food. (Where this is actually said has not been checked.)",
+    "actors": "No particular person or organization",
+    "caveats": "The meaning and the addressee of the words are not the same.",
+    "era": "Date unknown",
+    "type": "Checking “only in Japan” claims",
+    "fields": [
+     "Customs",
+     "Manners",
+     "Religion"
+    ],
+    "claim_form": "Rebuttal of the “unique and pure” type",
+    "confidence": "Confirmed",
+    "antiquity_claim_status": "Not confirmed",
+    "history": [
+     "Newly added."
+    ]
+   },
+   "sources": [
+    {
+     "id": "F313",
+     "type": "解説サイト(専門機関ではない)",
+     "title": "韓国語学習サイト:食事の前の言葉",
+     "url": "https://learnkorean24.com/?p=4804",
+     "title_en": "Korean-learning site: what Koreans say before eating",
+     "type_en": "Explanatory website (not a specialist body)"
+    },
+    {
+     "id": "F314",
+     "type": "百科事典(Wikipedia英語版)",
+     "title": "食前・食後の祈り",
+     "url": "https://en.wikipedia.org/wiki/Grace_(prayer)",
+     "title_en": "Grace (prayer)",
+     "type_en": "Encyclopedia (English Wikipedia)"
+    }
+   ]
+  },
+  {
+   "id": "N13",
+   "name": "浪費を惜しむ考えは他にもあるが、「もったいない」の意味の幅は独特とする研究がある",
+   "type": "「日本だけ」の検証",
+   "claim_form": "固有・純粋型への反証",
+   "era": "年代不明",
+   "era_range": "時期を確認できず",
+   "fields": [
+    "文化"
+   ],
+   "plain_summary": "英語にも浪費を戒めることわざがあります。一方、言葉の意味は英語の waste とは違うとする研究があります。",
+   "established": "英語には “Waste not, want not” という古いことわざがあります。言語学の論文は、「もったいない」には英語の waste にない意味があると分析しています。",
+   "antiquity_claim_status": "未確認",
+   "claim_note": "「もったいないの心は日本だけ」と言われることがあります。(この言い方が実際にどこで使われているかは、まだ調べていません。)",
+   "actors": "阪場裕道(研究者)",
+   "confidence": "要確認",
+   "caveats": "英語以外の言語との比較は調べていません。",
+   "last_checked": "2026-12-29",
+   "history": [
+    [
+     "2026-12-29",
+     "新しく追加しました。"
+    ]
+   ],
+   "en": {
+    "name": "Regret over waste exists elsewhere, though one study finds mottainai distinct",
+    "plain_summary": "English has a proverb against waste, but a study says the word differs from “waste”.",
+    "established": "English has the old saying “Waste not, want not”. A linguistics paper argues mottainai carries a meaning that “waste” lacks.",
+    "claim_note": "It is sometimes said that only Japan has the spirit of mottainai. (Where this is actually said has not been checked.)",
+    "actors": "Hiromichi Sakaba (researcher)",
+    "caveats": "Languages other than English were not compared.",
+    "era": "Date unknown",
+    "type": "Checking “only in Japan” claims",
+    "fields": [
+     "Culture"
+    ],
+    "claim_form": "Rebuttal of the “unique and pure” type",
+    "confidence": "Needs checking",
+    "antiquity_claim_status": "Not confirmed",
+    "history": [
+     "Newly added."
+    ]
+   },
+   "sources": [
+    {
+     "id": "F315",
+     "type": "学術論文",
+     "title": "阪場裕道:日本語の文化キーワードとしての「もったいない」",
+     "url": "https://ir.library.osaka-u.ac.jp/repo/ouka/all/88342/gbkp_2021_r7_061.pdf",
+     "title_en": "Sakaba: Mottainai as a Japanese cultural keyword",
+     "type_en": "Academic paper"
+    },
+    {
+     "id": "F316",
+     "type": "百科事典(Wikipedia英語版)",
+     "title": "もったいない",
+     "url": "https://en.wikipedia.org/wiki/Mottainai",
+     "title_en": "Mottainai",
+     "type_en": "Encyclopedia (English Wikipedia)"
+    }
+   ]
+  },
+  {
+   "id": "N14",
+   "name": "言葉にしない意味を読むのは日本だけではないとされる",
+   "type": "「日本だけ」の検証",
+   "claim_form": "固有・純粋型への反証",
+   "era": "年代不明",
+   "era_range": "時期を確認できず",
+   "fields": [
+    "文化"
+   ],
+   "plain_summary": "中国、韓国、アラブなども、文脈を重んじる文化に数えられています。",
+   "established": "人類学者ホールらの「高文脈文化」の分類では、日本のほか、アラブ、南欧、中国、韓国なども文脈を重んじる側に置かれます。",
+   "antiquity_claim_status": "未確認",
+   "claim_note": "「空気を読むのは日本人だけ」と言われることがあります。(この言い方が実際にどこで使われているかは、まだ調べていません。)",
+   "actors": "エドワード・T・ホールほか",
+   "confidence": "要確認",
+   "caveats": "この分類そのものに、実証が足りないという批判があります(2008年のメタ分析など)。",
+   "last_checked": "2026-12-29",
+   "history": [
+    [
+     "2026-12-29",
+     "新しく追加しました。"
+    ]
+   ],
+   "en": {
+    "name": "Reading unspoken meaning is said not to be only Japanese",
+    "plain_summary": "China, Korea and Arab cultures are also counted as relying heavily on context.",
+    "established": "In the “high-context culture” scheme of Hall and others, Arab and southern European cultures, China and Korea are placed with Japan.",
+    "claim_note": "It is sometimes said that only Japanese people read the air. (Where this is actually said has not been checked.)",
+    "actors": "Edward T. Hall and others",
+    "caveats": "The scheme itself is criticised as lacking empirical support (for example a 2008 meta-analysis).",
+    "era": "Date unknown",
+    "type": "Checking “only in Japan” claims",
+    "fields": [
+     "Culture"
+    ],
+    "claim_form": "Rebuttal of the “unique and pure” type",
+    "confidence": "Needs checking",
+    "antiquity_claim_status": "Not confirmed",
+    "history": [
+     "Newly added."
+    ]
+   },
+   "sources": [
+    {
+     "id": "F317",
+     "type": "百科事典(Wikipedia英語版)",
+     "title": "高文脈文化と低文脈文化",
+     "url": "https://en.wikipedia.org/wiki/High-context_and_low-context_cultures",
+     "title_en": "High-context and low-context cultures",
+     "type_en": "Encyclopedia (English Wikipedia)"
+    }
+   ]
+  },
+  {
+   "id": "N15",
+   "name": "客を手厚く迎える規範は世界各地にある",
+   "type": "「日本だけ」の検証",
+   "claim_form": "固有・純粋型への反証",
+   "era": "年代不明",
+   "era_range": "時期を確認できず",
+   "fields": [
+    "文化",
+    "マナー"
+   ],
+   "plain_summary": "古代ギリシャ、インド、アルバニアなどにも、客を大切にする決まりがあります。",
+   "established": "古代ギリシャのクセニア、インドやネパールの「客は神」、アルバニアやパシュトゥーンのもてなしの掟などが知られています。",
+   "antiquity_claim_status": "未確認",
+   "claim_note": "「おもてなしは日本だけ」と言われることがあります。(この言い方が実際にどこで使われているかは、まだ調べていません。)",
+   "actors": "特定の人物・組織はありません",
+   "confidence": "要確認",
+   "caveats": "おもてなしと直接比べた研究は確認していません。出典は百科事典1本です。",
+   "last_checked": "2026-12-29",
+   "history": [
+    [
+     "2026-12-29",
+     "新しく追加しました。"
+    ]
+   ],
+   "en": {
+    "name": "Norms of generous hospitality exist around the world",
+    "plain_summary": "Ancient Greece, India, Albania and others also have rules for honouring guests.",
+    "established": "Examples include xenia in ancient Greece, “the guest is God” in India and Nepal, and Albanian and Pashtun codes of hospitality.",
+    "claim_note": "It is sometimes said that omotenashi is found only in Japan. (Where this is actually said has not been checked.)",
+    "actors": "No particular person or organization",
+    "caveats": "No study comparing them directly with omotenashi was found. One encyclopedia source.",
+    "era": "Date unknown",
+    "type": "Checking “only in Japan” claims",
+    "fields": [
+     "Culture",
+     "Manners"
+    ],
+    "claim_form": "Rebuttal of the “unique and pure” type",
+    "confidence": "Needs checking",
+    "antiquity_claim_status": "Not confirmed",
+    "history": [
+     "Newly added."
+    ]
+   },
+   "sources": [
+    {
+     "id": "F318",
+     "type": "百科事典(Wikipedia英語版)",
+     "title": "もてなし",
+     "url": "https://en.wikipedia.org/wiki/Hospitality",
+     "title_en": "Hospitality",
+     "type_en": "Encyclopedia (English Wikipedia)"
     }
    ]
   }

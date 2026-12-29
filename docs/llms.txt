@@ -1,6 +1,6 @@
 # おとなでも間違う日本の伝統・歴史
 
-公開日: 2026-12-13 / 項目数: 121 (確認済 22・要確認 99・確認不可 0)
+公開日: 2026-12-29 / 項目数: 136 (確認済 25・要確認 111・確認不可 0)
 
 引用時は項目ID・確度・各項目の最終確認日を添えてください。確度の定義: 確認済=独立した複数の出典が一致、要確認=単一系統・本文未読・見解が分かれる、確認不可=裏付け未発見。
 
@@ -127,10 +127,25 @@
 - L09 骨上げ(全収骨と部分収骨) [年代不明・要確認] 最終確認日 2026-10-24
 - L12 屋敷神としての稲荷(家の敷地に祀る神) [年代不明・要確認] 最終確認日 2026-11-20
 - L13 恵比寿(えびす)信仰とえびす講の地域差 [年代不明・要確認] 最終確認日 2026-11-20
+- N01 虫の声を楽しむのは日本人だけではない [年代不明・要確認] 最終確認日 2026-12-29
+- N02 花を見て楽しむ宴は中国にもつながる [年代不明・要確認] 最終確認日 2026-12-29
+- N03 擬音語・擬態語が豊かなのは日本語だけではない [年代不明・要確認] 最終確認日 2026-12-29
+- N04 「甘え」のような気持ちは日本以外にもある [年代不明・要確認] 最終確認日 2026-12-29
+- N05 肩こりは日本人だけの不調ではない [年代不明・要確認] 最終確認日 2026-12-29
+- N06 生徒が学校を掃除するのは日本だけではない [年代不明・確認済] 最終確認日 2026-12-29
+- N07 家で靴を脱ぐのは日本だけではない [年代不明・確認済] 最終確認日 2026-12-29
+- N08 麺をすする食べ方は日本だけではない [年代不明・要確認] 最終確認日 2026-12-29
+- N09 元号の公的使用は漢字文化圏では日本だけとされる [年代不明・要確認] 最終確認日 2026-12-29
+- N10 金継ぎは日本の技法とされるが、器の修理は他国にもある [年代不明・要確認] 最終確認日 2026-12-29
+- N11 四季があるのは日本だけではない [年代不明・要確認] 最終確認日 2026-12-29
+- N12 食事の前の言葉や祈りは日本以外にもある [年代不明・確認済] 最終確認日 2026-12-29
+- N13 浪費を惜しむ考えは他にもあるが、「もったいない」の意味の幅は独特とする研究がある [年代不明・要確認] 最終確認日 2026-12-29
+- N14 言葉にしない意味を読むのは日本だけではないとされる [年代不明・要確認] 最終確認日 2026-12-29
+- N15 客を手厚く迎える規範は世界各地にある [年代不明・要確認] 最終確認日 2026-12-29
 
 ## English
 
-Traditions and History of Japan That Even Adults Get Wrong: a reference database of 121 items about common misconceptions on Japanese tradition and history, each with sources, a confidence mark (Confirmed / Needs checking / Not confirmable), caveats and a last-checked date. English text is a machine translation (by Claude) of the Japanese original and is in the en object of each item in data.json. Add ?lang=en to the page URL for the English view.
+Traditions and History of Japan That Even Adults Get Wrong: a reference database of 136 items about common misconceptions on Japanese tradition and history, each with sources, a confidence mark (Confirmed / Needs checking / Not confirmable), caveats and a last-checked date. English text is a machine translation (by Claude) of the Japanese original and is in the en object of each item in data.json. Add ?lang=en to the page URL for the English view.
 
 - G01 Toraijin and ancient immigrants [Ancient, Needs checking] last checked 2026-11-20
 - G02 The making of the Japanese people (genome research) [Ancient, Needs checking] last checked 2026-10-24
@@ -253,3 +268,18 @@ Traditions and History of Japan That Even Adults Get Wrong: a reference database
 - L09 Kotsuage (collecting bones; full and partial collection) [Date unknown, Needs checking] last checked 2026-10-24
 - L12 Inari as a household shrine (yashikigami, a god enshrined on a house’s grounds) [Date unknown, Needs checking] last checked 2026-11-20
 - L13 Ebisu belief and regional differences in Ebisu-kō [Date unknown, Needs checking] last checked 2026-11-20
+- N01 Japanese people are not the only ones who enjoy singing insects [Date unknown, Needs checking] last checked 2026-12-29
+- N02 Flower-viewing feasts have roots in China [Date unknown, Needs checking] last checked 2026-12-29
+- N03 Japanese is not the only language rich in mimetic words [Date unknown, Needs checking] last checked 2026-12-29
+- N04 Feelings like amae exist outside Japan too [Date unknown, Needs checking] last checked 2026-12-29
+- N05 Stiff shoulders are not an ailment of Japanese people only [Date unknown, Needs checking] last checked 2026-12-29
+- N06 Japan is not the only place where pupils clean their schools [Date unknown, Confirmed] last checked 2026-12-29
+- N07 Japan is not the only place where shoes come off at home [Date unknown, Confirmed] last checked 2026-12-29
+- N08 Slurping noodles is not only Japanese [Date unknown, Needs checking] last checked 2026-12-29
+- N09 Japan is described as the only Sinosphere country still using era names [Date unknown, Needs checking] last checked 2026-12-29
+- N10 Kintsugi is described as Japanese, but pottery repair exists elsewhere [Date unknown, Needs checking] last checked 2026-12-29
+- N11 Japan is not the only country with four seasons [Date unknown, Needs checking] last checked 2026-12-29
+- N12 Words and prayers before meals exist outside Japan [Date unknown, Confirmed] last checked 2026-12-29
+- N13 Regret over waste exists elsewhere, though one study finds mottainai distinct [Date unknown, Needs checking] last checked 2026-12-29
+- N14 Reading unspoken meaning is said not to be only Japanese [Date unknown, Needs checking] last checked 2026-12-29
+- N15 Norms of generous hospitality exist around the world [Date unknown, Needs checking] last checked 2026-12-29
