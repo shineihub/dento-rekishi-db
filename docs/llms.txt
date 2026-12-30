@@ -1,6 +1,6 @@
 # おとなでも間違う日本の伝統・歴史
 
-公開日: 2026-12-29 / 項目数: 136 (確認済 25・要確認 111・確認不可 0)
+公開日: 2026-12-30 / 項目数: 137 (確認済 25・要確認 112・確認不可 0)
 
 引用時は項目ID・確度・各項目の最終確認日を添えてください。確度の定義: 確認済=独立した複数の出典が一致、要確認=単一系統・本文未読・見解が分かれる、確認不可=裏付け未発見。
 
@@ -142,10 +142,11 @@
 - N13 浪費を惜しむ考えは他にもあるが、「もったいない」の意味の幅は独特とする研究がある [年代不明・要確認] 最終確認日 2026-12-29
 - N14 言葉にしない意味を読むのは日本だけではないとされる [年代不明・要確認] 最終確認日 2026-12-29
 - N15 客を手厚く迎える規範は世界各地にある [年代不明・要確認] 最終確認日 2026-12-29
+- N16 日本人は特に道徳心が高い、とは言い切れない [年代不明・要確認] 最終確認日 2026-12-30
 
 ## English
 
-Traditions and History of Japan That Even Adults Get Wrong: a reference database of 136 items about common misconceptions on Japanese tradition and history, each with sources, a confidence mark (Confirmed / Needs checking / Not confirmable), caveats and a last-checked date. English text is a machine translation (by Claude) of the Japanese original and is in the en object of each item in data.json. Add ?lang=en to the page URL for the English view.
+Traditions and History of Japan That Even Adults Get Wrong: a reference database of 137 items about common misconceptions on Japanese tradition and history, each with sources, a confidence mark (Confirmed / Needs checking / Not confirmable), caveats and a last-checked date. English text is a machine translation (by Claude) of the Japanese original and is in the en object of each item in data.json. Add ?lang=en to the page URL for the English view.
 
 - G01 Toraijin and ancient immigrants [Ancient, Needs checking] last checked 2026-11-20
 - G02 The making of the Japanese people (genome research) [Ancient, Needs checking] last checked 2026-10-24
@@ -283,3 +284,4 @@ Traditions and History of Japan That Even Adults Get Wrong: a reference database
 - N13 Regret over waste exists elsewhere, though one study finds mottainai distinct [Date unknown, Needs checking] last checked 2026-12-29
 - N14 Reading unspoken meaning is said not to be only Japanese [Date unknown, Needs checking] last checked 2026-12-29
 - N15 Norms of generous hospitality exist around the world [Date unknown, Needs checking] last checked 2026-12-29
+- N16 “Japanese people are exceptionally moral” cannot be stated flatly [Date unknown, Needs checking] last checked 2026-12-30

@@ -1,5 +1,5 @@
 {
- "retrieved": "2026-12-29",
+ "retrieved": "2026-12-30",
  "glossary": {
   "上知令": {
    "reading": "あげちれい",
@@ -11593,6 +11593,118 @@
      "url": "https://en.wikipedia.org/wiki/Hospitality",
      "title_en": "Hospitality",
      "type_en": "Encyclopedia (English Wikipedia)"
+    }
+   ]
+  },
+  {
+   "id": "N16",
+   "name": "日本人は特に道徳心が高い、とは言い切れない",
+   "type": "「日本だけ」の検証",
+   "claim_form": "固有・純粋型への反証",
+   "era": "年代不明",
+   "era_range": "時期を確認できず",
+   "fields": [
+    "文化",
+    "マナー"
+   ],
+   "plain_summary": "治安のように日本が上位の指標もありますが、寄付や人助けでは下位の調査もあります。「圧倒的」「日本だけ」とまでは言えません。",
+   "established": "指標によって日本の位置はちがいます。\n・殺人の発生率は、とても低い水準です。\n・公的部門の腐敗認識指数(2025年)は182か国中18位で、上位ですが首位ではありません。\n・CAFの寄付調査(2025年版)では、寄付の少なさや人助けの少なさで下位でした。\n・15か国の実験(2016年)では、クイズでは日本の参加者がもっとも正直、コイン投げでは不正直な側の4か国に入りました。\n理由として挙げられる「惻隠」は、中国の『孟子』にある言葉です。車内の静かさや行儀のよさも、昔から変わらないものではなく、戦前は乗り降りのもみ合いや不正乗車が問題になっていました。武士道が明治以降に語り直されたことは、M07を見てください。",
+   "antiquity_claim_status": "出典で確認",
+   "claim_note": "藤原正彦氏は産経新聞のインタビュー(2026年12月30日掲載)で、日本は世界でも圧倒的に道徳心が高いと述べ、縄文時代からの道徳や情緒が武士道精神の根にあるとしました。移民を減らすべきだという主張の理由にしています。",
+   "actors": "藤原正彦(発言者)",
+   "confidence": "要確認",
+   "caveats": "道徳心そのものを一つの数値で測る方法はありません。上の指標は、治安・制度・寄付文化・実験の方法の影響を受けます。「日本人は道徳心が低い」という意味でもありません。インタビューは転載ページを出典にしています。戦前の車内の様子は、今の日本人の道徳を直接示すものではありません。",
+   "last_checked": "2026-12-30",
+   "history": [
+    [
+     "2026-12-30",
+     "新しく追加しました。"
+    ]
+   ],
+   "en": {
+    "name": "“Japanese people are exceptionally moral” cannot be stated flatly",
+    "plain_summary": "Japan ranks high on some measures, such as public safety, but low in some surveys of giving and helping. It cannot be called overwhelmingly or uniquely moral.",
+    "established": "Japan’s position differs by measure.\n- The homicide rate is very low.\n- On the 2025 Corruption Perceptions Index (public sector) Japan is 18th of 182 countries: high, but not first.\n- In the CAF World Giving Report 2025, Japan was near or at the bottom for donating and helping.\n- In a 15-country experiment (2016), participants in Japan were the most honest in a quiz, but Japan was among the four least honest in a coin flip.\nThe word sokuin (compassion), offered as an example, appears in the Chinese classic Mencius. Quiet, orderly trains are not timeless either: before the war, scuffles at the doors and fare evasion were problems. On the Meiji-era retelling of bushidō, see M07.",
+    "claim_note": "In a Sankei Shimbun interview (published 30 December 2026), Fujiwara Masahiko said Japan’s morality is overwhelmingly high by world standards, and that morals and sentiments dating from the Jōmon period underlie the bushidō spirit. He gave this as a reason to reduce immigration.",
+    "actors": "Fujiwara Masahiko (speaker)",
+    "caveats": "No single number measures morality. These indicators are affected by public safety, institutions, giving culture and experimental method. This does not mean Japanese people are less moral. The interview is cited from a reprint page. Pre-war train behaviour does not directly show anyone’s morality today.",
+    "era": "Date unknown",
+    "type": "Checking “only in Japan” claims",
+    "fields": [
+     "Culture",
+     "Manners"
+    ],
+    "claim_form": "Rebuttal of the “unique and pure” type",
+    "confidence": "Needs checking",
+    "antiquity_claim_status": "Confirmed in sources",
+    "history": [
+     "Newly added."
+    ]
+   },
+   "sources": [
+    {
+     "id": "F319",
+     "type": "報道(インタビューの転載)",
+     "title": "産経新聞 話の肖像画・藤原正彦<29>(2026-12-30)",
+     "url": "https://jp.headtopics.com/news/1230222269234781025944-91132759",
+     "title_en": "Sankei Shimbun interview with Fujiwara Masahiko, part 29 (30 Dec 2026)",
+     "type_en": "Press interview (reprint)"
+    },
+    {
+     "id": "F320",
+     "type": "報道・解説記事",
+     "title": "nippon.com:日本の殺人発生率の国際比較",
+     "url": "https://www.nippon.com/en/articles/-/17889",
+     "title_en": "nippon.com: Japan's homicide rate compared",
+     "type_en": "News or explanatory article"
+    },
+    {
+     "id": "F321",
+     "type": "国際NGOの指標",
+     "title": "トランスペアレンシー・インターナショナル:日本の腐敗認識指数",
+     "url": "https://www.transparency.org/en/countries/japan",
+     "title_en": "Transparency International: Japan, Corruption Perceptions Index",
+     "type_en": "International NGO index"
+    },
+    {
+     "id": "F322",
+     "type": "民間団体の調査報告",
+     "title": "CAF World Giving Report 2025",
+     "url": "https://cdn.prod.website-files.com/67d1838beb72321adb3f57fc/684fe35981883f8156643c23_b73e54c572856504aefb9b02749ab5a0_CAF%20World%20Giving%20Report%202025.pdf",
+     "title_en": "CAF World Giving Report 2025",
+     "type_en": "Charity research report"
+    },
+    {
+     "id": "F323",
+     "type": "学術論文",
+     "title": "Hugh-Jones:15か国の正直さの実験(2016)",
+     "url": "https://ueaeprints.uea.ac.uk/id/eprint/58349/",
+     "title_en": "Hugh-Jones: Honesty, beliefs about honesty, and economic growth in 15 countries (2016)",
+     "type_en": "Academic paper"
+    },
+    {
+     "id": "F324",
+     "type": "学術論文",
+     "title": "片倉望:孟子の礼と性善説(公孫丑上の四端)",
+     "url": "https://tohoku.repo.nii.ac.jp/record/134903/files/0495-9930-1982-48-1.pdf",
+     "title_en": "Katakura: Mencius on ritual and the goodness of human nature",
+     "type_en": "Academic paper"
+    },
+    {
+     "id": "F325",
+     "type": "解説記事(研究者の寄稿)",
+     "title": "田中大介:戦前までの日本の車内マナー",
+     "url": "https://gendai.media/articles/-/131250",
+     "title_en": "Tanaka Daisuke: manners on Japanese trains in the past",
+     "type_en": "Article by a researcher"
+    },
+    {
+     "id": "F326",
+     "type": "書評・著者インタビュー",
+     "title": "日刊ゲンダイ:田中大介『電車で怒られた!』",
+     "url": "https://www.nikkan-gendai.com/articles/view/book/358813",
+     "title_en": "Nikkan Gendai on Tanaka Daisuke's history of train manners",
+     "type_en": "Book interview"
     }
    ]
   }
